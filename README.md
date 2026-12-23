@@ -1,7 +1,5 @@
 # AVENTO
 
-> **Experimental version.** The news carousel is the first thing on the home page. Not deployed to the live site; the current version is on the `main` branch.
-
 A service marketplace connecting customers with independent providers (insurance, vehicle check-ups, repair, car wash, tires, road assistance, detailing). AVENTO is the intermediary: partners deliver and price the services.
 
 Three web apps share one API:
@@ -27,7 +25,7 @@ Docs: [architecture & decisions](docs/ARCHITECTURE.md) · [API](docs/API.md) · 
 ## Customer site, cart and promotions
 The site at `/` shows the company, main products (most requested services) and promotions, then the catalog. Browsing is public; adding to the cart and sending a request need an account. The cart is a saved list per customer (`/api/me/cart`); each service is still requested separately. Promotions and the "About" text are managed in the admin panel (Promotions, Website content). Public endpoints: `GET /api/promotions`, `GET /api/featured`.
 
-News (carousel at the top of the home page, `#/news`) is managed in the admin panel under News, including the cover picture. The section is hidden while there is no published news. Public endpoints: `GET /api/news`, `GET /api/news/:id`.
+News (small panel in the hero of the home page, `#/news`) is managed in the admin panel under News, including the cover picture. The section is hidden while there is no published news. Public endpoints: `GET /api/news`, `GET /api/news/:id`.
 
 ## Telegram bot
 The bot opens the customer site as a Telegram Mini App. Setup: [docs/TELEGRAM.md](docs/TELEGRAM.md).

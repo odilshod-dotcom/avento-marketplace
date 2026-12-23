@@ -8,7 +8,7 @@ import { animatePage, initMotion } from './motion.js';
 import { initSettings, setTheme } from '/shared/settings.js';
 import { initDots } from '/shared/dots.js';
 import { applyLanguage } from '/shared/i18n.js';
-import { latestNews, newsSection, newsList, newsItem } from './news.js';
+import { latestNews, newsPanel, newsList, newsItem } from './news.js';
 
 const state = { user: null, settings: {}, content: {}, categories: [], cart: new Set() };
 const page = document.getElementById('page');
@@ -139,11 +139,10 @@ async function home() {
   const promoLink = (p) => (p.service_id ? `#/service/${p.service_id}` : p.category_slug ? `#/browse?category=${p.category_slug}` : '#/browse');
   const until = (p) => (p.ends_at ? `Until ${fmtDate(p.ends_at)}` : 'Ongoing');
   return h('div', [
-    newsSection(news),
     h('section', { class: 'hero' }, h('div', { class: 'wrap' },
       h('h1', c.hero_title), h('p', { class: 'lead' }, c.hero_subtitle),
       h('div', { class: 'hero-actions' }, h('a', { class: 'btn btn-white', href: '#/browse' }, 'Open the catalog', ic('arrow-right')), h('a', { class: 'btn btn-line', href: '#about', onclick: (e) => { e.preventDefault(); document.getElementById('about')?.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth' }); } }, 'About us')),
-      form,
+      form, newsPanel(news),
       h('div', { class: 'stats' }, h('div', h('b', String(total ?? items.length)), h('span', 'services in the catalog')), h('div', h('b', String(state.categories.length)), h('span', 'categories')), h('div', h('b', String(promos.length)), h('span', promos.length === 1 ? 'promotion running' : 'promotions running'))))),
     h('div', { class: 'wrap' },
       h('section', { class: 'section', id: 'about', 'data-dots': '' }, h('div', { class: 'about' }, h('div', h('h2', c.about_title), h('p', { class: 'lead' }, c.about_text)),

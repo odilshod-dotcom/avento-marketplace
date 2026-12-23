@@ -1,4 +1,4 @@
-// News: the carousel at the top of the home page, the list (#/news) and a single item (#/news/:id).
+// News: the small panel in the hero of the home page, the list (#/news) and a single item (#/news/:id).
 import { h, mount, api, qs, fmtDate, emptyState, pager } from '/shared/ui.js';
 
 const AUTOPLAY_MS = 5000;
@@ -12,14 +12,16 @@ function cover(n, lazy = true) {
   const fit = (e) => { if (e.target.naturalWidth < e.target.naturalHeight * 1.15) e.target.classList.add('whole'); };
   return h('div', { class: 'news-cover' }, h('img', { src: n.image_url, alt: '', loading: lazy ? 'lazy' : 'eager', decoding: 'async', onload: fit }));
 }
-const card = (n, i) => h('a', { class: 'news-card', href: `#/news/${n.id}` }, cover(n, i > 2), h('h3', n.title), date(n));
+const card = (n) => h('a', { class: 'news-card', href: `#/news/${n.id}` }, cover(n), h('h3', n.title), date(n));
 
-/** Latest news for the home page. The section is optional: a failure here must not break the page. */
-export const latestNews = () => api('GET', '/api/news?pageSize=8').then((r) => r.items).catch(() => []);
+const slide = (n, i) => h('a', { class: 'news-slide', href: `#/news/${n.id}` }, cover(n, i > 0), h('div', h('h3', n.title), date(n)));
 
-export function newsSection(items) {
+/** Latest news for the home page. The panel is optional: a failure here must not break the page. */
+export const latestNews = () => api('GET', '/api/news?pageSize=5').then((r) => r.items).catch(() => []);
+
+export function newsPanel(items) {
   if (!items.length) return null;
-  const track = h('div', { class: 'news-track', tabindex: '0', role: 'group', 'aria-label': 'News' }, items.map(card));
+  const track = h('div', { class: 'news-track', tabindex: '0', role: 'group', 'aria-label': 'News' }, items.map(slide));
   const dots = h('div', { class: 'news-dots' });
   const toggle = h('button', { class: 'news-play', type: 'button', onclick: () => { playing = !playing; paintToggle(); } });
   const controls = h('div', { class: 'news-controls' }, dots, toggle);
@@ -41,8 +43,8 @@ export function newsSection(items) {
   new ResizeObserver(measure).observe(track);
   paintToggle();
 
-  const section = h('section', { class: 'section news', id: 'news' },
-    h('div', { class: 'wrap' }, h('div', { class: 'section-title' }, h('div', h('span', { class: 'eyebrow' }, 'Press centre'), h('h2', 'News')), h('a', { class: 'news-all', href: '#/news' }, 'All news', icon('arrow-right')))),
+  const section = h('section', { class: 'hero-news', id: 'news', 'aria-label': 'News' },
+    h('div', { class: 'hero-news-head' }, h('h2', 'News'), h('a', { class: 'news-all', href: '#/news' }, 'All news', icon('arrow-right'))),
     track, controls);
   // Autoplay waits while the reader points at, touches or tabs through the cards.
   track.addEventListener('pointerenter', () => { held = true; }); track.addEventListener('pointerleave', () => { held = false; });
