@@ -74,7 +74,7 @@ function observe() {
 export async function applyLanguage() {
   const { lang: next } = P.apply();
   if (next !== 'en') {
-    try { compile((await import(`/shared/i18n/${next}.js`)).default); }
+    try { compile((await import(`/shared/i18n/${next}.js?v=2`)).default); }
     catch { compile({}); }
   } else compile({});
   lang = next; missing.clear();

@@ -5,9 +5,9 @@ import {
   money, priceLabel, discountText, fmtDate, fmtDateTime, fmtSlot, setCurrency, WEEKDAYS, pager,
 } from '/shared/ui.js';
 import { animatePage, initMotion } from './motion.js';
-import { initSettings, setTheme } from '/shared/settings.js';
+import { initSettings, setTheme } from '/shared/settings.js?v=2';
 import { initDots } from '/shared/dots.js';
-import { applyLanguage } from '/shared/i18n.js';
+import { applyLanguage } from '/shared/i18n.js?v=2';
 import { latestNews, newsPanel, newsList, newsItem } from './news.js?v=2';
 
 const state = { user: null, settings: {}, content: {}, categories: [], cart: new Set() };

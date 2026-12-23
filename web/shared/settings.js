@@ -1,7 +1,7 @@
 // Floating settings: always bottom-right on the customer site, the partner dashboard and the admin console.
 // Opens as a small popover anchored to the button (not a modal). Theme, language, text size and font are saved on this device.
 import { h } from '/shared/ui.js';
-import { applyLanguage, LANGS } from '/shared/i18n.js';
+import { applyLanguage, LANGS } from '/shared/i18n.js?v=2';
 
 const P = window.aventoPrefs;
 const NS = 'http://www.w3.org/2000/svg';

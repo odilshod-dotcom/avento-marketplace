@@ -2,9 +2,9 @@ import {
   h, mount, api, ApiError, createRouter, field, onSubmit, toast, act, confirmDialog, formModal, emptyState, badge,
   money, priceLabel, discountText, fmtDate, fmtDateTime, fmtSlot, setCurrency, WEEKDAYS, table,
 } from '/shared/ui.js';
-import { initSettings } from '/shared/settings.js';
+import { initSettings } from '/shared/settings.js?v=2';
 import { initDots } from '/shared/dots.js';
-import { applyLanguage } from '/shared/i18n.js';
+import { applyLanguage } from '/shared/i18n.js?v=2';
 
 
 const root = document.getElementById('root');
