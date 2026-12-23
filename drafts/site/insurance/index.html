@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страхование авто и имущества | AVENTO</title>
+  <link rel="stylesheet" href="insurance.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/shared/brand/logo-circle.webp" alt="" width="36" height="36"> AVENTO</a>
+      <a href="/">На главную</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Страхование</p>
+      <h1 id="title">ОСАГО</h1>
+      <p id="lead">Обязательная страховка ответственности водителя</p>
+    </div>
+  </section>
+
+  <nav class="steps" aria-label="Шаги">
+    <ol class="wrap" id="steps"></ol>
+  </nav>
+
+  <main class="wrap">
+    <h2>Что хотите застраховать?</h2>
+    <div class="products" id="products"></div>
+
+    <div class="layout">
+      <div>
+      <section id="program">
+        <h2 id="plans-title">Что страхуем</h2>
+        <p class="note" id="intro"></p>
+        <div class="plans" id="plans"></div>
+        <div class="calc" id="calc" hidden>
+          <label>Стоимость автомобиля, сум
+            <input id="car" type="text" inputmode="numeric" autocomplete="off" placeholder="например, 200 000 000">
+          </label>
+          <div class="chips" id="chips"></div>
+        </div>
+        <p class="note" id="note"></p>
+      </section>
+      <form id="form" hidden></form>
+      </div>
+
+      <aside class="summary">
+        <p class="tag" id="s-tag"></p>
+        <h3 id="s-name"></h3>
+        <dl>
+          <div><dt>Страховая сумма</dt><dd id="s-cover"></dd></div>
+          <div><dt>Программа</dt><dd id="s-plan"></dd></div>
+          <div><dt>Срок</dt><dd>1 год</dd></div>
+          <div class="total"><dt>Цена</dt><dd id="s-price"></dd></div>
+        </dl>
+        <button class="btn" id="go" type="button">Продолжить ›</button>
+        <p class="small">Отправка заявки бесплатна. Точную цену подтвердим после проверки данных.</p>
+      </aside>
+    </div>
+
+    <h2>Вопросы и ответы</h2>
+    <details><summary>Почему ОСАГО у всех стоит одинаково?</summary><p>Тариф ОСАГО устанавливает государство. Цена зависит от типа транспорта, территории использования и срока.</p></details>
+    <details><summary>Чем миникаско отличается от полного каско?</summary><p>У миникаско фиксированные страховая сумма и цена. Полное каско считается от стоимости машины и покрывает больше.</p></details>
+    <details><summary>Что значит цена «от»?</summary><p>Это минимальная цена. Точную сумму рассчитают после проверки данных.</p></details>
+
+    <footer>
+      <p>Цены предварительные и могут измениться. Полис выдаёт лицензированная страховая компания на условиях договора страхования.</p>
+    </footer>
+  </main>
+  <script src="insurance.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>

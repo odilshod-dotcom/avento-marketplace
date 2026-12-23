@@ -1,0 +1,566 @@
+0	Home
+1	Services
+2	Rewards
+3	Main
+4	For partners
+5	Search services
+6	Contact support
+7	Support
+8	Cart
+9	Switch to light theme
+10	Switch to dark theme
+11	Sign in
+12	Menu
+13	Footer
+14	Page not found
+15	The page you are looking for does not exist.
+16	Back to home
+17	Removed from cart
+18	Added to cart
+19	In cart
+20	Add to cart
+21	Saved
+22	Save
+23	Category
+24	All categories
+25	Search
+26	Service categories
+27	Browse
+28	Ongoing
+29	Marketplace for car services
+30	Open the catalog
+31	About us
+32	Promotions
+33	Current offers from our partners
+34	Main products
+35	The most requested services
+36	No services yet
+37	Approved partners will appear here soon.
+38	Categories
+39	Pick what your car needs
+40	Previous
+41	Next
+42	How rewards work
+43	Filters
+44	City
+45	Any city
+46	Min
+47	Max
+48	Accepts Rewards vouchers
+49	Apply
+50	Reset
+51	Sort
+52	Newest first
+53	Price: low to high
+54	Price: high to low
+55	All services
+56	Nothing here yet
+57	No providers match these filters. Try another category or clear the filters.
+58	Show all services
+59	Service not found
+60	It may have been removed.
+61	Browse services
+62	Provided by 
+63	Price
+64	Duration
+65	Location
+66	Phone
+67	No Rewards vouchers
+68	Opening hours
+69	Closed
+70	Service price
+71	Total
+72	Request this service
+73	Sign in to send a request. The provider confirms time and final price.
+74	Sign in to request
+75	Create an account
+76	Voucher code
+77	Preferred date and time
+78	Shared with the provider only after they accept.
+79	Notes
+80	Vehicle, plate number, anything relevant
+81	Voucher code 
+82	Send request
+83	Sending a request does not charge you. The provider sets the final price.
+84	Request sent
+85	Provider not found
+86	Provider
+87	No services listed
+88	No vouchers yet
+89	Complete a qualifying service to earn your first reward.
+90	How vouchers work
+91	Vouchers are issued automatically when a provider marks a qualifying request as completed.
+92	Each voucher has a unique code, works once, and expires on the date shown.
+93	Vouchers are valid only with participating providers and are verified by AVENTO’s servers.
+94	If a request is declined or cancelled, the voucher is returned to you.
+95	Your vouchers
+96	Email
+97	Password
+98	New to AVENTO? 
+99	Registration is closed
+100	New accounts are temporarily unavailable.
+101	Full name
+102	At least 10 characters, with letters and numbers.
+103	Create account
+104	Already registered? 
+105	Requests
+106	Vouchers
+107	Profile
+108	Unavailable
+109	Remove
+110	Your cart is empty
+111	Add services from the catalog, then send a request for each one.
+112	No requests yet
+113	Find a service and send your first request.
+114	Nothing saved
+115	Save services to compare them later.
+116	Account
+117	Your details
+118	Save changes
+119	Profile updated
+120	Change password
+121	Current password
+122	New password
+123	Update password
+124	Password updated
+125	Sign out
+126	Request not found
+127	My requests
+128	Your request has been sent. The provider will review it and confirm.
+129	The provider accepted your request and may contact you.
+130	This request is complete. Check your vouchers for any reward.
+131	The provider could not take this request. Any voucher you used was returned.
+132	You cancelled this request.
+133	Preferred time
+134	Your note
+135	Provider note
+136	Submitted
+137	Progress
+138	Cancel this request? Any voucher you applied will be returned.
+139	Cancel request
+140	Request cancelled
+141	We cannot reach the server
+142	Please try again in a moment.
+143	
+144	
+145	
+146	Flexible
+147	Sunday
+148	Monday
+149	Tuesday
+150	Wednesday
+151	Thursday
+152	Friday
+153	Saturday
+154	Accepted
+155	Completed
+156	Declined
+157	Cancelled
+158	Active
+159	Approved
+160	Pending review
+161	Suspended
+162	Disabled
+163	Used
+164	Expired
+165	Revoked
+166	Inactive
+167	Valid
+168	Not valid here
+169	Request failed
+170	Network error. Check your connection.
+171	Loading
+172	Something went wrong
+173	Please try again.
+174	Reload
+175	Close
+176	Cancel
+177	Confirm
+178	Are you sure?
+179	Copy
+180	Copied
+181	Copy failed
+182	
+183	Overview
+184	Services & pricing
+185	Availability
+186	Verify voucher
+187	Business profile
+188	AVENTO Partner
+189	Partner
+190	Your business is awaiting approval by AVENTO. You can set up services and opening hours now; they become visible to customers once approved.
+191	Your business is suspended. Contact AVENTO support.
+192	Review now →
+193	New requests
+194	Revenue (completed)
+195	Vouchers honoured
+196	Acceptance rate
+197	Requests, last 30 days
+198	Today
+199	Upcoming bookings
+200	No accepted bookings with a scheduled time.
+201	Top services
+202	Service
+203	Revenue
+204	All
+205	New
+206	Request
+207	Customer
+208	Status
+209	Accept
+210	Decline
+211	No requests in this view
+212	Request accepted
+213	Marked as completed
+214	Request declined
+215	Decline request
+216	Mark as completed
+217	Mark completed
+218	Confirm the service was delivered. The customer may receive a reward voucher.
+219	The customer will see your note.
+220	Note to customer
+221	All requests
+222	Reference
+223	Shown after you accept
+224	Voucher
+225	Customer pays
+226	Received
+227	A voucher was applied. Charge the customer the amount above.
+228	History
+229	Edit service
+230	Add service
+231	Title
+232	Duration (minutes)
+233	Price type
+234	Fixed price
+235	Starting from
+236	Description
+237	Visible to customers
+238	Service updated
+239	Service added
+240	Edit
+241	Service hidden (it has request history)
+242	Service deleted
+243	No services yet. Add your first service to appear in the marketplace.
+244	Day
+245	Opens
+246	Closes
+247	Customers can only request times inside these weekly opening hours. Leave the list empty to accept requests for any time (you then confirm the time with the customer).
+248	Add opening hours
+249	Availability saved
+250	Please check the highlighted fields
+251	Each window needs valid times, and closing must be after opening.
+252	Save availability
+253	Enter the code a customer shows you. AVENTO checks it on the server and tells you whether it is valid at your business. Vouchers are applied when the customer sends a request and cannot be reused.
+254	Verify
+255	Already used
+256	Discount
+257	Expires
+258	Used on request
+259	This voucher is valid at your business. The customer must apply it when sending a request through AVENTO.
+260	This voucher is restricted and cannot be used at your business. Enable Rewards participation in your business profile to accept general vouchers.
+261	No voucher with that code.
+262	Business name
+263	Address
+264	Website
+265	Accept AVENTO Rewards vouchers
+266	Participating businesses can be chosen by customers who hold reward vouchers. You agree to honour the discount shown on the request.
+267	Save profile
+268	Profile saved
+269	Your name
+270	Register business
+271	Partner sign in
+272	Register your business
+273	List your services and receive requests from AVENTO customers. New businesses are reviewed before they appear in the marketplace.
+274	Back to marketplace
+275	
+276	
+277	
+278	
+279	Applications
+280	Marketplace
+281	Partners
+282	Customers
+283	Reward rules
+284	Redemptions
+285	Website content
+286	Platform
+287	Settings
+288	Employees & roles
+289	Audit log
+290	AVENTO Admin
+291	Admin
+292	Update
+293	No access
+294	Your role does not include this area.
+295	All statuses
+296	Review →
+297	Approved partners
+298	Active services
+299	New applications
+300	Completed value
+301	Active vouchers
+302	Vouchers redeemed
+303	Discounts given
+304	Applications by status
+305	Search reference, email, partner
+306	Application
+307	Created
+308	Change status
+309	Use this to resolve stuck requests. Completing an application issues reward vouchers; declining or cancelling returns any applied voucher.
+310	New status
+311	Note
+312	Status updated
+313	Search business or email
+314	Pending
+315	Business
+316	Updated
+317	Joined
+318	Partner approved
+319	Approve
+320	Suspend
+321	Partner suspended
+322	Search name or email
+323	Disable
+324	Customer enabled
+325	Customer disabled
+326	Enable
+327	Search service or partner
+328	Service hidden (has history)
+329	Edit category
+330	Add category
+331	Name
+332	Sort order
+333	Order
+334	Delete
+335	Category deleted
+336	No specific service
+337	Edit promotion
+338	Add promotion
+339	Text
+340	One or two sentences, shown on the home page.
+341	Badge
+342	Short label, for example -15%
+343	No category
+344	Starts on
+345	Ends on
+346	Visible on the site
+347	Promotion
+348	Links to
+349	Catalog
+350	Dates
+351	Promotion deleted
+352	Edit reward rule
+353	New reward rule
+354	Save rule
+355	When a request in the trigger category is completed, the customer automatically receives a single-use voucher.
+356	Rule name
+357	Trigger: completed service in
+358	Any category
+359	Voucher usable on
+360	Discount type
+361	Percent
+362	Value
+363	Percent: whole number 1–100.
+364	Valid for (days)
+365	Rule saved
+366	New rule
+367	Reward rules are the platform’s automatic discounts. Vouchers are issued only to customers, only once per completed request, and are validated by the server at redemption.
+368	Rule
+369	Trigger
+370	Reward
+371	Validity
+372	Issued
+373	Rule removed
+374	No rules yet
+375	Create voucher
+376	Leave the owner empty for a bearer voucher anyone can use. With no partner selected it works at any partner that accepts Rewards.
+377	Code
+378	Leave blank to generate a unique code.
+379	Owner (customer email)
+380	Restrict to partners 
+381	Internal note
+382	Voucher created
+383	Share this code with the customer:
+384	Done
+385	Search code or owner email
+386	Owner
+387	Rewards partners
+388	Origin
+389	Revoke
+390	Voucher revoked
+391	Redemption history
+392	Redeemed
+393	State
+394	Applied
+395	No redemptions yet
+396	Home: headline
+397	Home: sub-headline
+398	About: title
+399	About: text
+400	About: points (JSON list of {title, text})
+401	How it works: title
+402	How it works: steps (JSON list of {title, text})
+403	Rewards: title
+404	Rewards: description
+405	Marketplace disclaimer
+406	Footer text
+407	Publish changes
+408	Website content updated
+409	View site
+410	Platform name
+411	Support email
+412	Currency (ISO code)
+413	Used to display prices. Existing prices are not converted.
+414	Minimum lead time for requests (hours)
+415	Allow new registrations
+416	Approve new partners automatically
+417	Off by default. Recommended to review partners before they go live.
+418	Save settings
+419	Settings saved
+420	Platform settings
+421	Add employee
+422	Temporary password
+423	Role
+424	Employee added
+425	Employee updated
+426	New role
+427	Role name
+428	Permissions
+429	Role saved
+430	Employees
+431	You
+432	Roles & permissions
+433	System
+434	Everything
+435	None
+436	Members
+437	Role deleted
+438	When
+439	Who
+440	Action
+441	Target
+442	Details
+443	Administration
+444	Authorised employees only. Sign-ins are logged.
+445	
+446	
+447	
+448	
+449	
+450	
+451	
+452	
+453	
+454	
+455	
+456	
+457	
+458	services in the catalog
+459	categories
+460	promotion running
+461	promotions running
+462	Settings
+463	Theme
+464	Light
+465	Dark
+466	Language
+467	Device language
+468	Text size
+469	Font
+470	Site font
+471	Device font
+472	Reset to defaults
+473	Insurance
+474	Vehicle Check-up
+475	Car Repair
+476	Car Wash
+477	Tire Services
+478	Road Assistance
+479	Car Detailing
+480	Exterior and interior washing
+481	Tire fitting, balancing and storage
+482	Towing and roadside help
+483	Polishing, coating and restoration
+484	Car services from independent providers, in one place.
+485	Compare independent providers for insurance, repairs, check-ups and more. Send one request through AVENTO and track it to completion.
+486	About AVENTO
+487	AVENTO is a marketplace for car services. We do not perform the services ourselves: independent providers publish their services and prices, and you send them a request through one account.
+488	Independent providers
+489	Every provider is reviewed by AVENTO before it appears in the catalog.
+490	One request, tracked
+491	Send a request, follow its status and get the contact details of the provider once it is accepted.
+492	Your data stays yours
+493	Providers see your phone and full name only after they accept your request.
+494	How AVENTO works
+495	Find
+496	Browse approved providers and compare services and prices.
+497	Request
+498	Send a request with your preferred time. The provider confirms it.
+499	Completed services can earn vouchers for other AVENTO partners.
+500	AVENTO Rewards
+501	Complete a qualifying service and receive a single-use voucher for participating partners.
+502	AVENTO is a marketplace. Services are provided by independent partners, who set their own prices and availability.
+503	AVENTO connects customers with independent service providers.
+504	{0} results
+505	{0} result
+506	Until {0}
+507	Voucher {0}
+508	From {0}
+509	Estimated total for available services: {0}. Each service is sent to its provider as a separate request, and the provider confirms the final price.
+510	You have {0} new request waiting.
+511	You have {0} new requests waiting.
+512	Daily requests, {0} in total
+513	Price ({0})
+514	Remove “{0}”? If it has requests it will be hidden instead of deleted.
+515	Change status · {0}
+516	Suspend {0}? They will be hidden from customers and signed out.
+517	Disable {0}? They will be signed out and unable to sign in.
+518	Remove “{0}”? Services with request history are hidden instead of deleted.
+519	Delete “{0}”?
+520	Fixed amount ({0})
+521	Delete “{0}”? Rules that already issued vouchers are deactivated instead.
+522	Revoke voucher {0}? It can no longer be used.
+523	Returned {0}
+524	Edit {0}
+525	Edit role: {0}
+526	Delete role “{0}”?
+527	AVENTO | Car services marketplace
+528	{0} minutes
+529	(optional)
+530	submitted
+531	accepted
+532	{0} min
+533	Compare independent providers and send one request.
+534	AVENTO is a marketplace. Independent providers set services and prices; you send one request.
+535	Reviewed by AVENTO before they appear.
+536	Send one request and follow its status.
+537	Providers see your details only after they accept.
+538	Browse and compare services.
+539	Send a request. The provider confirms.
+540	Earn vouchers for other partners.
+541	Complete a service, get a single-use voucher.
+542	Services are provided by independent partners.
+543	Independent car services in one place.
+544	Sign in to send a request.
+545	No charge. The provider sets the final price.
+546	Nothing matches. Try other filters.
+547	Add services from the catalog.
+548	Estimated total: {0}
+549	News
+550	All news
+551	Press centre
+552	Pause
+553	Play
+554	Go to news {0}
+555	No news yet
+556	News not found
+557	Add news
+558	Edit news
+559	News deleted
+560	Cover picture
+561	Publish date
+562	Leave empty to keep the current picture.
+563	JPG, PNG or WebP. Landscape works best.
+564	Use a JPG, PNG or WebP picture
+565	A future date keeps the news hidden until then.

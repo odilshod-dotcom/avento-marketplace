@@ -1,0 +1,110 @@
+/* AVENTO Liquid Glass theme (light). Shared by the glass marketplace, partner dashboard and admin console. */
+:root {
+  --bg: #f4f2ee; --surface: rgba(255,255,255,.5); --ink: #1B365D; --ink-2: rgba(27,54,93,.8);
+  --muted: rgba(27,54,93,.6); --line: rgba(27,54,93,.14); --line-strong: rgba(27,54,93,.28);
+  --accent: #005A9C; --accent-hover: #1B365D; --accent-soft: rgba(0,90,156,.1);
+  --ok: #14633a; --ok-soft: rgba(40,160,90,.18); --warn: #7a4e00; --warn-soft: rgba(240,170,40,.24);
+  --bad: #a32619; --bad-soft: rgba(220,70,55,.16); --info: #005A9C; --info-soft: rgba(70,130,230,.18);
+  --lite-bg: rgba(255,255,255,.22);
+  --lite-shadow: inset 0 1px 1px rgba(255,255,255,.95), 0 10px 30px rgba(40,60,90,.14);
+}
+body { background: #f3f6f9; color: var(--ink); overflow-x: hidden; }
+#glass-canvas, #glass-top-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#glass-canvas { z-index: 0; } #glass-top-canvas { z-index: 20; }
+a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(27,54,93,.35); }
+h1, h2, h3 { color: var(--ink); }
+/* Glass surfaces. `.glass` is drawn by the WebGL shader (transparent in CSS); `.lite` is CSS-only for repeated items. */
+.glass { position: relative; z-index: 1; background: transparent; box-shadow: 0 18px 32px -14px rgba(40,60,90,.35); }
+.lite, html.no-webgl .glass, html.no-webgl .glass-top {
+  background: var(--lite-bg); backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255,255,255,.85); box-shadow: var(--lite-shadow);
+}
+
+.panel { border-radius: 38px; padding: 34px; }
+.lite { border-radius: 24px; padding: 20px; }
+.stack-g > * + * { margin-top: 16px; }
+.cols-2 { display: grid; grid-template-columns: minmax(0,1fr) 380px; gap: 22px; align-items: start; }
+.grid-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.sticky { position: sticky; top: 100px; }
+
+/* Icons: SVG files in /glass/icons are used as masks, so they take the text colour. */
+.ic { display: inline-block; width: 1.25em; height: 1.25em; flex: none; vertical-align: -0.25em; background: currentColor;
+  -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.ic.lg { width: 28px; height: 28px; } .ic.xl { width: 44px; height: 44px; }
+/* Controls re-skinned for light glass */
+.btn { backdrop-filter: blur(14px) saturate(170%); -webkit-backdrop-filter: blur(14px) saturate(170%); text-shadow: none; position: relative; transition: transform .15s ease, background-color .2s ease, box-shadow .2s ease; }
+.btn:active { transform: scale(.96); }
+.btn-primary { background: linear-gradient(180deg, rgba(96,193,229,.72), rgba(0,90,156,.82)); color: #fff; border: 1px solid rgba(255,255,255,.7);
+  box-shadow: inset 0 1.5px 1px rgba(255,255,255,.85), inset 0 -6px 12px rgba(27,54,93,.28), 0 8px 20px rgba(0,90,156,.28); text-shadow: 0 1px 2px rgba(27,54,93,.45); }
+.btn-primary:hover { background: linear-gradient(180deg, rgba(120,205,235,.8), rgba(0,90,156,.92)); }
+.btn-secondary { background: linear-gradient(180deg, rgba(255,255,255,.7), rgba(255,255,255,.28)); color: var(--ink); border: 1px solid rgba(255,255,255,.85);
+  box-shadow: inset 0 1.5px 1px #fff, inset 0 -4px 10px rgba(96,193,229,.18), 0 6px 16px rgba(27,54,93,.12); }
+.btn-secondary:hover { background: linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.45)); }
+.btn-ghost { color: var(--ink); } .btn-ghost:hover { background: rgba(255,255,255,.45); box-shadow: inset 0 1px 1px #fff; }
+.btn-danger { background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(220,70,55,.16)); color: #a32619; border: 1px solid rgba(255,255,255,.8); box-shadow: inset 0 1.5px 1px #fff, 0 6px 14px rgba(163,38,25,.12); }
+.btn-danger:hover { background: linear-gradient(180deg, rgba(255,255,255,.7), rgba(220,70,55,.26)); }
+.input, .select, .textarea { background: rgba(255,255,255,.55); color: var(--ink); border-color: rgba(27,54,93,.2); text-shadow: none; backdrop-filter: blur(8px); border-radius: 14px; }
+.input::placeholder, .textarea::placeholder { color: rgba(27,54,93,.45); }
+.input:focus, .select:focus, .textarea:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(27,54,93,.12); }
+.select option { color: #111; }
+.field > .label { color: var(--ink-2); }
+.badge { background: rgba(27,54,93,.09); color: var(--ink-2); text-shadow: none; }
+.badge.ok { background: var(--ok-soft); color: var(--ok); } .badge.warn { background: var(--warn-soft); color: var(--warn); }
+.badge.bad { background: var(--bad-soft); color: var(--bad); } .badge.info { background: var(--info-soft); color: var(--info); }
+.form-error { background: var(--bad-soft); color: var(--bad); } .field .error { color: var(--bad); }
+.notice { background: rgba(255,255,255,.5); border-color: rgba(255,255,255,.8); color: var(--ink); backdrop-filter: blur(10px); }
+.empty { color: var(--muted); } .empty h3 { color: var(--ink); }
+.kv dt { color: var(--muted); }
+.timeline li { border-color: rgba(27,54,93,.3); } .timeline li::before { background: var(--ink); }
+dialog.modal { background: rgba(255,255,255,.72); backdrop-filter: blur(28px) saturate(160%); -webkit-backdrop-filter: blur(28px) saturate(160%); border: 1px solid rgba(255,255,255,.9); color: var(--ink); box-shadow: var(--lite-shadow), 0 30px 80px rgba(30,45,70,.25); }
+dialog.modal::backdrop { background: rgba(230,236,244,.55); backdrop-filter: blur(3px); }
+.modal-head, .modal-foot { background: transparent; border-color: rgba(27,54,93,.12); }
+.toast { background: rgba(27,54,93,.88); color: #fff; backdrop-filter: blur(16px); }
+
+
+/* Quiet chrome (unslop): flat solid controls, hairlines, neutral soft shadows, nested radii 24 > 16 > 10 */
+.btn { backdrop-filter: none; -webkit-backdrop-filter: none; border-radius: 10px; text-shadow: none; }
+.btn:active { transform: scale(.98); }
+.btn-primary { background: #005A9C; border: 1px solid #005A9C; color: #fff; box-shadow: none; text-shadow: none; }
+.btn-primary:hover { background: #1B365D; border-color: #1B365D; }
+.btn-secondary { background: rgba(255,255,255,.7); border: 1px solid rgba(27,54,93,.2); box-shadow: none; color: var(--ink); }
+.btn-secondary:hover { background: #fff; border-color: rgba(27,54,93,.4); }
+.btn-ghost:hover { background: rgba(27,54,93,.07); box-shadow: none; }
+.btn-danger { background: rgba(255,255,255,.7); border: 1px solid rgba(163,38,25,.35); box-shadow: none; color: #a32619; }
+.btn-danger:hover { background: rgba(220,70,55,.1); }
+.input, .select, .textarea { border-radius: 10px; background: rgba(255,255,255,.8); border-color: rgba(27,54,93,.2); }
+.lite, html.no-webgl .glass, html.no-webgl .glass-top { background: rgba(255,255,255,.66); border: 1px solid rgba(27,54,93,.1); box-shadow: 0 2px 10px rgba(27,54,93,.07); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.lite, .card, .stat, .notice { border-radius: 16px; }
+.panel { border-radius: 24px; padding: 32px; }
+.glass { box-shadow: 0 2px 10px rgba(27,54,93,.07); border: 1px solid rgba(27,54,93,.1); }
+.badge { border-radius: 6px; }
+
+/* Glass as the element itself: backdrop refracts through an SVG displacement filter (Chromium), light rim from inset shadows.
+   Browsers without url() backdrop-filters fall back to the plain blur on the next line. */
+.btn-secondary, .btn-ghost.glassy, .glass-top, .dock .indicator {
+  -webkit-backdrop-filter: blur(6px) saturate(1.6); backdrop-filter: blur(6px) saturate(1.6);
+}
+@supports (backdrop-filter: url(#lg-filter)) {
+  .btn-secondary, .glass-top, .dock .indicator, .btn-primary { -webkit-backdrop-filter: url(#lg-filter) blur(2px) saturate(1.7); backdrop-filter: url(#lg-filter) blur(2px) saturate(1.7); }
+}
+.btn-secondary { background: rgba(255,255,255,.28); border: 1px solid rgba(255,255,255,.7);
+  box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.95), inset -1.5px -1.5px 1px rgba(27,54,93,.14), 0 4px 14px rgba(27,54,93,.12); }
+.btn-secondary:hover { background: rgba(255,255,255,.5); border-color: rgba(255,255,255,.9); }
+.btn-primary { background: rgba(0,90,156,.74); border: 1px solid rgba(255,255,255,.55);
+  box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.7), inset -1.5px -1.5px 1px rgba(27,54,93,.35), 0 6px 16px rgba(0,90,156,.25); }
+.btn-primary:hover { background: rgba(0,90,156,.86); border-color: rgba(255,255,255,.7); }
+.glass-top { background: rgba(255,255,255,.22); border: 1px solid rgba(255,255,255,.7);
+  box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.95), inset -1.5px -1.5px 1px rgba(27,54,93,.12), 0 8px 24px rgba(27,54,93,.14); }
+.dock .indicator { background: rgba(0,90,156,.2); border: 1px solid rgba(255,255,255,.6);
+  box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.8), inset -1.5px -1.5px 1px rgba(0,90,156,.25); }
+
+html.no-webgl .glass { background: rgba(255,255,255,.55); -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); border: 1px solid rgba(255,255,255,.8); box-shadow: inset 1.5px 1.5px 1px rgba(255,255,255,.9), 0 4px 18px rgba(27,54,93,.1); }
+
+/* Primary button: keep a readable edge on white surfaces, never let the label touch the border */
+.btn { white-space: nowrap; padding-inline: 20px; }
+.btn-primary { border-color: rgba(27,54,93,.45); }
+.searchbar .btn { padding-inline: 24px; align-self: stretch; }
+
+/* Search button follows the pill shape of its bar; no dark outline */
+.btn-primary { border-color: rgba(255,255,255,.55); }
+.searchbar .btn { border-radius: 100px; align-self: stretch; }

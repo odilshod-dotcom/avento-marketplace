@@ -1,0 +1,366 @@
+0|Inicio
+1|Servicios
+2|Recompensas
+3|Principal
+4|Para socios
+5|Buscar servicios
+6|Contactar con soporte
+7|Soporte
+8|Carrito
+9|Cambiar al tema claro
+10|Cambiar al tema oscuro
+11|Iniciar sesión
+12|Menú
+13|Pie de página
+14|Página no encontrada
+15|La página que buscas no existe.
+16|Volver al inicio
+17|Eliminado del carrito
+18|Añadido al carrito
+19|En el carrito
+20|Añadir al carrito
+21|Guardados
+22|Guardar
+23|Categoría
+24|Todas las categorías
+25|Buscar
+26|Categorías de servicios
+27|Explorar
+28|Sin fecha límite
+29|Marketplace de servicios para el automóvil
+30|Abrir el catálogo
+31|Sobre nosotros
+32|Promociones
+33|Ofertas actuales de nuestros socios
+34|Servicios destacados
+35|Los servicios más solicitados
+36|Aún no hay servicios
+37|Los socios aprobados aparecerán aquí pronto.
+38|Categorías
+39|Elige lo que necesita tu coche
+40|Anterior
+41|Siguiente
+42|Cómo funcionan las recompensas
+43|Filtros
+44|Ciudad
+45|Cualquier ciudad
+46|Mín.
+47|Máx.
+48|Acepta cupones de recompensas
+49|Aplicar
+50|Restablecer
+51|Ordenar
+52|Más recientes primero
+53|Precio: de menor a mayor
+54|Precio: de mayor a menor
+55|Todos los servicios
+56|Todavía no hay nada aquí
+57|Ningún proveedor coincide con estos filtros. Prueba otra categoría o borra los filtros.
+58|Mostrar todos los servicios
+59|Servicio no encontrado
+60|Puede que se haya eliminado.
+61|Explorar servicios
+62|Ofrecido por
+63|Precio
+64|Duración
+65|Ubicación
+66|Teléfono
+67|No acepta cupones de recompensas
+68|Horario
+69|Cerrado
+70|Precio del servicio
+71|Total
+72|Solicitar este servicio
+73|Inicia sesión para enviar una solicitud. El proveedor confirma la hora y el precio final.
+74|Inicia sesión para solicitar
+75|Crear una cuenta
+76|Código de cupón
+77|Fecha y hora preferidas
+78|Solo se comparte con el proveedor cuando acepte.
+79|Notas
+80|Vehículo, matrícula y cualquier dato relevante
+81|Código de cupón
+82|Enviar solicitud
+83|Enviar una solicitud no supone ningún cargo. El proveedor fija el precio final.
+84|Solicitud enviada
+85|Proveedor no encontrado
+86|Proveedor
+87|No hay servicios publicados
+88|Aún no hay cupones
+89|Completa un servicio válido para ganar tu primera recompensa.
+90|Cómo funcionan los cupones
+91|Los cupones se emiten automáticamente cuando un proveedor marca como completada una solicitud válida.
+92|Cada cupón tiene un código único, se usa una sola vez y caduca en la fecha indicada.
+93|Los cupones solo valen con proveedores participantes y los verifican los servidores de AVENTO.
+94|Si se rechaza o cancela una solicitud, el cupón se te devuelve.
+95|Tus cupones
+96|Correo electrónico
+97|Contraseña
+98|¿Nuevo en AVENTO?
+99|El registro está cerrado
+100|Las cuentas nuevas no están disponibles por el momento.
+101|Nombre completo
+102|Al menos 10 caracteres, con letras y números.
+103|Crear cuenta
+104|¿Ya tienes cuenta?
+105|Solicitudes
+106|Cupones
+107|Perfil
+108|No disponible
+109|Quitar
+110|Tu carrito está vacío
+111|Añade servicios del catálogo y envía una solicitud para cada uno.
+112|Aún no hay solicitudes
+113|Busca un servicio y envía tu primera solicitud.
+114|Nada guardado
+115|Guarda servicios para compararlos más tarde.
+116|Cuenta
+117|Tus datos
+118|Guardar cambios
+119|Perfil actualizado
+120|Cambiar contraseña
+121|Contraseña actual
+122|Nueva contraseña
+123|Actualizar contraseña
+124|Contraseña actualizada
+125|Cerrar sesión
+126|Solicitud no encontrada
+127|Mis solicitudes
+128|Tu solicitud se ha enviado. El proveedor la revisará y la confirmará.
+129|El proveedor aceptó tu solicitud y puede ponerse en contacto contigo.
+130|Esta solicitud está completada. Revisa tus cupones por si hay recompensa.
+131|El proveedor no pudo atender esta solicitud. Se ha devuelto el cupón que usaste.
+132|Cancelaste esta solicitud.
+133|Hora preferida
+134|Tu nota
+135|Nota del proveedor
+136|Enviada
+137|Progreso
+138|¿Cancelar esta solicitud? Se devolverá el cupón aplicado.
+139|Cancelar solicitud
+140|Solicitud cancelada
+141|No podemos conectar con el servidor
+142|Inténtalo de nuevo en un momento.
+146|Flexible
+147|Domingo
+148|Lunes
+149|Martes
+150|Miércoles
+151|Jueves
+152|Viernes
+153|Sábado
+154|Aceptada
+155|Completada
+156|Rechazada
+157|Cancelada
+158|Activo
+159|Aprobado
+160|Pendiente de revisión
+161|Suspendido
+162|Desactivado
+163|Usado
+164|Caducado
+165|Revocado
+166|Inactivo
+167|Válido
+168|No válido aquí
+169|La solicitud falló
+170|Error de red. Comprueba tu conexión.
+171|Cargando
+172|Algo salió mal
+173|Inténtalo de nuevo.
+174|Recargar
+175|Cerrar
+176|Cancelar
+177|Confirmar
+178|¿Seguro?
+179|Copiar
+180|Copiado
+181|No se pudo copiar
+183|Resumen
+184|Servicios y precios
+185|Disponibilidad
+186|Verificar cupón
+187|Perfil del negocio
+188|AVENTO Socio
+189|Socio
+190|Tu negocio está pendiente de aprobación por AVENTO. Ya puedes configurar servicios y horarios; serán visibles para los clientes una vez aprobado.
+191|Tu negocio está suspendido. Contacta con el soporte de AVENTO.
+192|Revisar ahora →
+193|Solicitudes nuevas
+194|Ingresos (completadas)
+195|Cupones canjeados
+196|Tasa de aceptación
+197|Solicitudes, últimos 30 días
+198|Hoy
+199|Próximas reservas
+200|No hay reservas aceptadas con hora programada.
+201|Servicios principales
+202|Servicio
+203|Ingresos
+204|Todas
+205|Nuevas
+206|Solicitud
+207|Cliente
+208|Estado
+209|Aceptar
+210|Rechazar
+211|No hay solicitudes en esta vista
+212|Solicitud aceptada
+213|Marcada como completada
+214|Solicitud rechazada
+215|Rechazar solicitud
+216|Marcar como completada
+217|Marcar como completada
+218|Confirma que el servicio se prestó. El cliente puede recibir un cupón de recompensa.
+219|El cliente verá tu nota.
+220|Nota para el cliente
+221|Todas las solicitudes
+222|Referencia
+223|Se muestra tras aceptar
+224|Cupón
+225|El cliente paga
+226|Recibida
+227|Se aplicó un cupón. Cobra al cliente el importe indicado arriba.
+228|Historial
+229|Editar servicio
+230|Añadir servicio
+231|Título
+232|Duración (minutos)
+233|Tipo de precio
+234|Precio fijo
+235|Desde
+236|Descripción
+237|Visible para los clientes
+238|Servicio actualizado
+239|Servicio añadido
+240|Editar
+241|Servicio oculto (tiene historial de solicitudes)
+242|Servicio eliminado
+243|Aún no hay servicios. Añade el primero para aparecer en el marketplace.
+244|Día
+245|Abre
+246|Cierra
+247|Los clientes solo pueden pedir horas dentro de este horario semanal. Deja la lista vacía para aceptar solicitudes a cualquier hora (la confirmarás con el cliente).
+248|Añadir horario
+249|Disponibilidad guardada
+250|Revisa los campos resaltados
+251|Cada franja necesita horas válidas, y el cierre debe ser posterior a la apertura.
+252|Guardar disponibilidad
+253|Introduce el código que te muestra el cliente. AVENTO lo comprueba en el servidor y te dice si es válido en tu negocio. Los cupones se aplican al enviar la solicitud y no pueden reutilizarse.
+254|Verificar
+255|Ya usado
+256|Descuento
+257|Caduca
+258|Usado en la solicitud
+259|Este cupón es válido en tu negocio. El cliente debe aplicarlo al enviar la solicitud a través de AVENTO.
+260|Este cupón está restringido y no se puede usar en tu negocio. Activa la participación en Recompensas en el perfil del negocio para aceptar cupones generales.
+261|No hay ningún cupón con ese código.
+262|Nombre del negocio
+263|Dirección
+264|Sitio web
+265|Aceptar cupones de AVENTO Rewards
+266|Los negocios participantes pueden ser elegidos por clientes con cupones de recompensa. Te comprometes a respetar el descuento indicado en la solicitud.
+267|Guardar perfil
+268|Perfil guardado
+269|Tu nombre
+270|Registrar negocio
+271|Acceso para socios
+272|Registra tu negocio
+273|Publica tus servicios y recibe solicitudes de clientes de AVENTO. Los negocios nuevos se revisan antes de aparecer en el marketplace.
+274|Volver al marketplace
+458|servicios en el catálogo
+459|categorías
+460|promoción activa
+461|promociones activas
+462|Ajustes
+463|Tema
+464|Claro
+465|Oscuro
+466|Idioma
+467|Idioma del dispositivo
+468|Tamaño del texto
+469|Fuente
+470|Fuente del sitio
+471|Fuente del dispositivo
+472|Restablecer valores
+473|Seguros
+474|Revisión del vehículo
+475|Reparación de coches
+476|Lavado de coches
+477|Servicios de neumáticos
+478|Asistencia en carretera
+479|Detallado
+480|Lavado exterior e interior
+481|Montaje, equilibrado y almacenaje de neumáticos
+482|Grúa y asistencia en carretera
+483|Pulido, recubrimientos y restauración
+484|Servicios para el coche de proveedores independientes, en un solo lugar.
+485|Compara proveedores independientes de seguros, reparaciones, revisiones y más. Envía una sola solicitud a través de AVENTO y síguela hasta su finalización.
+486|Sobre AVENTO
+487|AVENTO es un marketplace de servicios para el automóvil. No prestamos los servicios nosotros: proveedores independientes publican sus servicios y precios, y tú les envías una solicitud desde una sola cuenta.
+488|Proveedores independientes
+489|AVENTO revisa a cada proveedor antes de que aparezca en el catálogo.
+490|Una solicitud, con seguimiento
+491|Envía una solicitud, sigue su estado y recibe los datos de contacto del proveedor cuando la acepte.
+492|Tus datos son tuyos
+493|Los proveedores ven tu teléfono y nombre completo solo después de aceptar tu solicitud.
+494|Cómo funciona AVENTO
+495|Encuentra
+496|Explora proveedores aprobados y compara servicios y precios.
+498|Envía una solicitud con tu hora preferida. El proveedor la confirma.
+499|Los servicios completados pueden dar cupones para otros socios de AVENTO.
+500|AVENTO Rewards
+501|Completa un servicio válido y recibe un cupón de un solo uso para socios participantes.
+502|AVENTO es un marketplace. Los servicios los prestan socios independientes, que fijan sus propios precios y disponibilidad.
+503|AVENTO conecta a clientes con proveedores de servicios independientes.
+504|{0} resultados
+505|{0} resultado
+506|Hasta {0}
+507|Cupón {0}
+508|Desde {0}
+509|Total estimado de los servicios disponibles: {0}. Cada servicio se envía a su proveedor como una solicitud aparte, y el proveedor confirma el precio final.
+510|Tienes {0} solicitud nueva en espera.
+511|Tienes {0} solicitudes nuevas en espera.
+512|Solicitudes diarias, {0} en total
+513|Precio ({0})
+514|¿Quitar «{0}»? Si tiene solicitudes, se ocultará en lugar de eliminarse.
+527|AVENTO | Marketplace de servicios para el automóvil
+528|{0} minutos
+529|(opcional)
+530|enviada
+531|aceptada
+532|{0} min
+533|Compara proveedores independientes y envía una solicitud.
+534|AVENTO es un marketplace. Los proveedores independientes fijan servicios y precios; tú envías una solicitud.
+535|Revisados por AVENTO antes de aparecer.
+536|Una solicitud, con seguimiento de estado.
+537|Los proveedores ven tus datos solo tras aceptar.
+538|Explora y compara servicios.
+539|Envía una solicitud. El proveedor confirma.
+540|Gana cupones para otros socios.
+541|Completa un servicio y recibe un cupón de un solo uso.
+542|Los servicios los prestan socios independientes.
+543|Servicios para el coche de proveedores independientes, en un solo lugar.
+544|Inicia sesión para enviar una solicitud.
+545|Sin cargo. El proveedor fija el precio final.
+546|Sin resultados. Prueba con otros filtros.
+547|Añade servicios del catálogo.
+548|Total estimado: {0}
+549|Noticias
+550|Todas las noticias
+551|Sala de prensa
+552|Pausar
+553|Reproducir
+554|Ir a la noticia {0}
+555|Aún no hay noticias
+556|Noticia no encontrada
+557|Añadir noticia
+558|Editar noticia
+559|Noticia eliminada
+560|Imagen de portada
+561|Fecha de publicación
+562|Déjelo vacío para mantener la imagen actual.
+563|JPG, PNG o WebP. Mejor en horizontal.
+564|Use una imagen JPG, PNG o WebP
+565|Con una fecha futura, la noticia queda oculta hasta ese día.

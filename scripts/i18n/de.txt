@@ -1,0 +1,366 @@
+0|Startseite
+1|Leistungen
+2|Prämien
+3|Hauptmenü
+4|Für Partner
+5|Leistungen suchen
+6|Support kontaktieren
+7|Support
+8|Warenkorb
+9|Zum hellen Design wechseln
+10|Zum dunklen Design wechseln
+11|Anmelden
+12|Menü
+13|Fußbereich
+14|Seite nicht gefunden
+15|Die gesuchte Seite existiert nicht.
+16|Zur Startseite
+17|Aus dem Warenkorb entfernt
+18|Zum Warenkorb hinzugefügt
+19|Im Warenkorb
+20|In den Warenkorb
+21|Gemerkt
+22|Merken
+23|Kategorie
+24|Alle Kategorien
+25|Suchen
+26|Leistungskategorien
+27|Ansehen
+28|Laufend
+29|Marktplatz für Autoleistungen
+30|Katalog öffnen
+31|Über uns
+32|Aktionen
+33|Aktuelle Angebote unserer Partner
+34|Beliebte Leistungen
+35|Die am häufigsten angefragten Leistungen
+36|Noch keine Leistungen
+37|Freigegebene Partner erscheinen hier in Kürze.
+38|Kategorien
+39|Wählen Sie, was Ihr Auto braucht
+40|Zurück
+41|Weiter
+42|So funktionieren Prämien
+43|Filter
+44|Stadt
+45|Beliebige Stadt
+46|Min.
+47|Max.
+48|Akzeptiert Prämiengutscheine
+49|Anwenden
+50|Zurücksetzen
+51|Sortieren
+52|Neueste zuerst
+53|Preis: aufsteigend
+54|Preis: absteigend
+55|Alle Leistungen
+56|Hier ist noch nichts
+57|Keine Anbieter passen zu diesen Filtern. Probieren Sie eine andere Kategorie oder setzen Sie die Filter zurück.
+58|Alle Leistungen anzeigen
+59|Leistung nicht gefunden
+60|Sie wurde möglicherweise entfernt.
+61|Leistungen durchsuchen
+62|Angeboten von
+63|Preis
+64|Dauer
+65|Standort
+66|Telefon
+67|Keine Prämiengutscheine
+68|Öffnungszeiten
+69|Geschlossen
+70|Preis der Leistung
+71|Gesamt
+72|Diese Leistung anfragen
+73|Melden Sie sich an, um eine Anfrage zu senden. Der Anbieter bestätigt Zeit und Endpreis.
+74|Anmelden und anfragen
+75|Konto erstellen
+76|Gutscheincode
+77|Gewünschtes Datum und Uhrzeit
+78|Wird dem Anbieter erst nach Annahme angezeigt.
+79|Notizen
+80|Fahrzeug, Kennzeichen, alles Wichtige
+81|Gutscheincode
+82|Anfrage senden
+83|Das Senden einer Anfrage kostet nichts. Der Anbieter legt den Endpreis fest.
+84|Anfrage gesendet
+85|Anbieter nicht gefunden
+86|Anbieter
+87|Keine Leistungen eingetragen
+88|Noch keine Gutscheine
+89|Schließen Sie eine passende Leistung ab, um Ihre erste Prämie zu erhalten.
+90|So funktionieren Gutscheine
+91|Gutscheine werden automatisch ausgestellt, wenn ein Anbieter eine passende Anfrage als abgeschlossen markiert.
+92|Jeder Gutschein hat einen eindeutigen Code, gilt einmal und läuft am angezeigten Datum ab.
+93|Gutscheine gelten nur bei teilnehmenden Anbietern und werden von den AVENTO-Servern geprüft.
+94|Wird eine Anfrage abgelehnt oder storniert, erhalten Sie den Gutschein zurück.
+95|Ihre Gutscheine
+96|E-Mail
+97|Passwort
+98|Neu bei AVENTO?
+99|Registrierung geschlossen
+100|Neue Konten sind vorübergehend nicht verfügbar.
+101|Vollständiger Name
+102|Mindestens 10 Zeichen, mit Buchstaben und Zahlen.
+103|Konto erstellen
+104|Schon registriert?
+105|Anfragen
+106|Gutscheine
+107|Profil
+108|Nicht verfügbar
+109|Entfernen
+110|Ihr Warenkorb ist leer
+111|Fügen Sie Leistungen aus dem Katalog hinzu und senden Sie dann für jede eine Anfrage.
+112|Noch keine Anfragen
+113|Finden Sie eine Leistung und senden Sie Ihre erste Anfrage.
+114|Nichts gemerkt
+115|Merken Sie Leistungen, um sie später zu vergleichen.
+116|Konto
+117|Ihre Daten
+118|Änderungen speichern
+119|Profil aktualisiert
+120|Passwort ändern
+121|Aktuelles Passwort
+122|Neues Passwort
+123|Passwort aktualisieren
+124|Passwort aktualisiert
+125|Abmelden
+126|Anfrage nicht gefunden
+127|Meine Anfragen
+128|Ihre Anfrage wurde gesendet. Der Anbieter prüft sie und bestätigt.
+129|Der Anbieter hat Ihre Anfrage angenommen und kann sich bei Ihnen melden.
+130|Diese Anfrage ist abgeschlossen. Prüfen Sie Ihre Gutscheine auf eine Prämie.
+131|Der Anbieter konnte diese Anfrage nicht übernehmen. Ein verwendeter Gutschein wurde zurückgegeben.
+132|Sie haben diese Anfrage storniert.
+133|Gewünschte Zeit
+134|Ihre Notiz
+135|Notiz des Anbieters
+136|Gesendet
+137|Fortschritt
+138|Diese Anfrage stornieren? Ein angewendeter Gutschein wird zurückgegeben.
+139|Anfrage stornieren
+140|Anfrage storniert
+141|Der Server ist nicht erreichbar
+142|Bitte versuchen Sie es gleich noch einmal.
+146|Flexibel
+147|Sonntag
+148|Montag
+149|Dienstag
+150|Mittwoch
+151|Donnerstag
+152|Freitag
+153|Samstag
+154|Angenommen
+155|Abgeschlossen
+156|Abgelehnt
+157|Storniert
+158|Aktiv
+159|Freigegeben
+160|In Prüfung
+161|Gesperrt
+162|Deaktiviert
+163|Eingelöst
+164|Abgelaufen
+165|Widerrufen
+166|Inaktiv
+167|Gültig
+168|Hier nicht gültig
+169|Anfrage fehlgeschlagen
+170|Netzwerkfehler. Prüfen Sie Ihre Verbindung.
+171|Wird geladen
+172|Etwas ist schiefgelaufen
+173|Bitte versuchen Sie es erneut.
+174|Neu laden
+175|Schließen
+176|Abbrechen
+177|Bestätigen
+178|Sind Sie sicher?
+179|Kopieren
+180|Kopiert
+181|Kopieren fehlgeschlagen
+183|Übersicht
+184|Leistungen & Preise
+185|Verfügbarkeit
+186|Gutschein prüfen
+187|Firmenprofil
+188|AVENTO Partner
+189|Partner
+190|Ihr Unternehmen wartet auf die Freigabe durch AVENTO. Sie können Leistungen und Öffnungszeiten schon einrichten; sie werden nach der Freigabe für Kunden sichtbar.
+191|Ihr Unternehmen ist gesperrt. Kontaktieren Sie den AVENTO-Support.
+192|Jetzt ansehen →
+193|Neue Anfragen
+194|Umsatz (abgeschlossen)
+195|Eingelöste Gutscheine
+196|Annahmequote
+197|Anfragen der letzten 30 Tage
+198|Heute
+199|Anstehende Buchungen
+200|Keine angenommenen Buchungen mit festem Termin.
+201|Top-Leistungen
+202|Leistung
+203|Umsatz
+204|Alle
+205|Neu
+206|Anfrage
+207|Kunde
+208|Status
+209|Annehmen
+210|Ablehnen
+211|Keine Anfragen in dieser Ansicht
+212|Anfrage angenommen
+213|Als abgeschlossen markiert
+214|Anfrage abgelehnt
+215|Anfrage ablehnen
+216|Als abgeschlossen markieren
+217|Als abgeschlossen markieren
+218|Bestätigen Sie, dass die Leistung erbracht wurde. Der Kunde kann einen Prämiengutschein erhalten.
+219|Der Kunde sieht Ihre Notiz.
+220|Notiz an den Kunden
+221|Alle Anfragen
+222|Referenz
+223|Wird nach Annahme angezeigt
+224|Gutschein
+225|Kunde zahlt
+226|Eingegangen
+227|Ein Gutschein wurde angewendet. Berechnen Sie dem Kunden den oben genannten Betrag.
+228|Verlauf
+229|Leistung bearbeiten
+230|Leistung hinzufügen
+231|Titel
+232|Dauer (Minuten)
+233|Preisart
+234|Festpreis
+235|Ab
+236|Beschreibung
+237|Für Kunden sichtbar
+238|Leistung aktualisiert
+239|Leistung hinzugefügt
+240|Bearbeiten
+241|Leistung ausgeblendet (es gibt Anfragen dazu)
+242|Leistung gelöscht
+243|Noch keine Leistungen. Fügen Sie Ihre erste hinzu, um im Marktplatz zu erscheinen.
+244|Tag
+245|Öffnet
+246|Schließt
+247|Kunden können nur Zeiten innerhalb dieser wöchentlichen Öffnungszeiten anfragen. Lassen Sie die Liste leer, um Anfragen für jede Zeit anzunehmen (die Zeit klären Sie dann mit dem Kunden).
+248|Öffnungszeiten hinzufügen
+249|Verfügbarkeit gespeichert
+250|Bitte prüfen Sie die markierten Felder
+251|Jedes Zeitfenster braucht gültige Zeiten, und das Ende muss nach dem Beginn liegen.
+252|Verfügbarkeit speichern
+253|Geben Sie den Code ein, den der Kunde Ihnen zeigt. AVENTO prüft ihn auf dem Server und teilt mit, ob er bei Ihnen gültig ist. Gutscheine werden beim Senden der Anfrage angewendet und können nicht erneut genutzt werden.
+254|Prüfen
+255|Bereits eingelöst
+256|Rabatt
+257|Läuft ab
+258|Eingelöst bei Anfrage
+259|Dieser Gutschein ist bei Ihnen gültig. Der Kunde muss ihn beim Senden der Anfrage über AVENTO anwenden.
+260|Dieser Gutschein ist eingeschränkt und bei Ihnen nicht nutzbar. Aktivieren Sie die Teilnahme an Prämien im Firmenprofil, um allgemeine Gutscheine anzunehmen.
+261|Kein Gutschein mit diesem Code.
+262|Firmenname
+263|Adresse
+264|Website
+265|AVENTO-Rewards-Gutscheine akzeptieren
+266|Teilnehmende Unternehmen können von Kunden mit Prämiengutscheinen gewählt werden. Sie verpflichten sich, den in der Anfrage genannten Rabatt zu gewähren.
+267|Profil speichern
+268|Profil gespeichert
+269|Ihr Name
+270|Unternehmen registrieren
+271|Partner-Anmeldung
+272|Unternehmen registrieren
+273|Veröffentlichen Sie Ihre Leistungen und erhalten Sie Anfragen von AVENTO-Kunden. Neue Unternehmen werden geprüft, bevor sie im Marktplatz erscheinen.
+274|Zurück zum Marktplatz
+458|Leistungen im Katalog
+459|Kategorien
+460|Aktion läuft
+461|Aktionen laufen
+462|Einstellungen
+463|Design
+464|Hell
+465|Dunkel
+466|Sprache
+467|Gerätesprache
+468|Textgröße
+469|Schrift
+470|Website-Schrift
+471|Geräteschrift
+472|Auf Standard zurücksetzen
+473|Versicherung
+474|Fahrzeugcheck
+475|Autoreparatur
+476|Autowäsche
+477|Reifenservice
+478|Pannenhilfe
+479|Autoaufbereitung
+480|Außen- und Innenwäsche
+481|Reifenmontage, Auswuchten und Einlagerung
+482|Abschleppen und Pannenhilfe
+483|Polieren, Beschichten und Aufarbeiten
+484|Autoleistungen unabhängiger Anbieter an einem Ort.
+485|Vergleichen Sie unabhängige Anbieter für Versicherung, Reparatur, Fahrzeugchecks und mehr. Senden Sie eine Anfrage über AVENTO und verfolgen Sie sie bis zum Abschluss.
+486|Über AVENTO
+487|AVENTO ist ein Marktplatz für Autoleistungen. Wir erbringen die Leistungen nicht selbst: Unabhängige Anbieter veröffentlichen Leistungen und Preise, und Sie senden ihnen über ein Konto eine Anfrage.
+488|Unabhängige Anbieter
+489|Jeder Anbieter wird von AVENTO geprüft, bevor er im Katalog erscheint.
+490|Eine Anfrage, nachverfolgbar
+491|Senden Sie eine Anfrage, verfolgen Sie den Status und erhalten Sie die Kontaktdaten des Anbieters nach Annahme.
+492|Ihre Daten bleiben Ihre
+493|Anbieter sehen Ihre Telefonnummer und Ihren vollen Namen erst nach Annahme Ihrer Anfrage.
+494|So funktioniert AVENTO
+495|Finden
+496|Durchsuchen Sie freigegebene Anbieter und vergleichen Sie Leistungen und Preise.
+498|Senden Sie eine Anfrage mit Wunschzeit. Der Anbieter bestätigt sie.
+499|Abgeschlossene Leistungen können Gutscheine für andere AVENTO-Partner einbringen.
+500|AVENTO Rewards
+501|Schließen Sie eine passende Leistung ab und erhalten Sie einen Einmalgutschein für teilnehmende Partner.
+502|AVENTO ist ein Marktplatz. Die Leistungen erbringen unabhängige Partner, die ihre Preise und Verfügbarkeit selbst festlegen.
+503|AVENTO verbindet Kunden mit unabhängigen Dienstleistern.
+504|{0} Ergebnisse
+505|{0} Ergebnis
+506|Bis {0}
+507|Gutschein {0}
+508|Ab {0}
+509|Geschätzte Summe der verfügbaren Leistungen: {0}. Jede Leistung geht als eigene Anfrage an ihren Anbieter, der den Endpreis bestätigt.
+510|Sie haben {0} neue Anfrage in Wartestellung.
+511|Sie haben {0} neue Anfragen in Wartestellung.
+512|Tägliche Anfragen, insgesamt {0}
+513|Preis ({0})
+514|„{0}“ entfernen? Bei vorhandenen Anfragen wird sie ausgeblendet statt gelöscht.
+527|AVENTO | Marktplatz für Autoleistungen
+528|{0} Minuten
+529|(optional)
+530|gesendet
+531|angenommen
+532|{0} Min.
+533|Anbieter vergleichen und eine Anfrage senden.
+534|AVENTO ist ein Marktplatz. Unabhängige Anbieter legen Leistungen und Preise fest; Sie senden eine Anfrage.
+535|Vor der Veröffentlichung von AVENTO geprüft.
+536|Eine Anfrage, Status im Blick.
+537|Anbieter sehen Ihre Daten erst nach Annahme.
+538|Leistungen ansehen und vergleichen.
+539|Anfrage senden. Der Anbieter bestätigt.
+540|Gutscheine für andere Partner sammeln.
+541|Leistung abschließen, Einmalgutschein erhalten.
+542|Die Leistungen erbringen unabhängige Partner.
+543|Autoleistungen unabhängiger Anbieter an einem Ort.
+544|Melden Sie sich an, um eine Anfrage zu senden.
+545|Kostenlos. Der Anbieter legt den Endpreis fest.
+546|Nichts gefunden. Ändern Sie die Filter.
+547|Leistungen aus dem Katalog hinzufügen.
+548|Geschätzt: {0}
+549|Nachrichten
+550|Alle Nachrichten
+551|Pressezentrum
+552|Pause
+553|Abspielen
+554|Zu Nachricht {0}
+555|Noch keine Nachrichten
+556|Nachricht nicht gefunden
+557|Nachricht hinzufügen
+558|Nachricht bearbeiten
+559|Nachricht gelöscht
+560|Titelbild
+561|Veröffentlichungsdatum
+562|Leer lassen, um das aktuelle Bild zu behalten.
+563|JPG, PNG oder WebP. Am besten im Querformat.
+564|Bitte ein JPG-, PNG- oder WebP-Bild verwenden
+565|Bei einem künftigen Datum bleibt die Nachricht bis dahin verborgen.

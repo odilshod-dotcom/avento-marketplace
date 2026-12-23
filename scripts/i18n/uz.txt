@@ -1,0 +1,366 @@
+0|Bosh sahifa
+1|Xizmatlar
+2|Bonuslar
+3|Asosiy
+4|Hamkorlar uchun
+5|Xizmatlarni qidirish
+6|Yordam xizmatiga yozish
+7|Yordam
+8|Savat
+9|Yorug‘ mavzuga o‘tish
+10|Qorong‘i mavzuga o‘tish
+11|Kirish
+12|Menyu
+13|Pastki qism
+14|Sahifa topilmadi
+15|Siz izlayotgan sahifa mavjud emas.
+16|Bosh sahifaga
+17|Savatdan olib tashlandi
+18|Savatga qo‘shildi
+19|Savatda
+20|Savatga qo‘shish
+21|Saqlanganlar
+22|Saqlash
+23|Toifa
+24|Barcha toifalar
+25|Qidirish
+26|Xizmat toifalari
+27|Ko‘rish
+28|Muddatsiz
+29|Avtomobil xizmatlari marketpleysi
+30|Katalogni ochish
+31|Biz haqimizda
+32|Aksiyalar
+33|Hamkorlarimizning joriy takliflari
+34|Asosiy xizmatlar
+35|Eng ko‘p so‘ralgan xizmatlar
+36|Hozircha xizmatlar yo‘q
+37|Tasdiqlangan hamkorlar tez orada shu yerda paydo bo‘ladi.
+38|Toifalar
+39|Avtomobilingizga nima kerakligini tanlang
+40|Oldingi
+41|Keyingi
+42|Bonuslar qanday ishlaydi
+43|Filtrlar
+44|Shahar
+45|Istalgan shahar
+46|Dan
+47|Gacha
+48|Bonus vaucherlarini qabul qiladi
+49|Qo‘llash
+50|Tozalash
+51|Saralash
+52|Avval yangilari
+53|Narx: arzondan qimmatga
+54|Narx: qimmatdan arzonga
+55|Barcha xizmatlar
+56|Hozircha bo‘sh
+57|Mos ijrochilar topilmadi. Boshqa toifani tanlang yoki filtrlarni tozalang.
+58|Barcha xizmatlarni ko‘rsatish
+59|Xizmat topilmadi
+60|U o‘chirilgan bo‘lishi mumkin.
+61|Xizmatlarni ko‘rish
+62|Ijrochi:
+63|Narx
+64|Davomiyligi
+65|Manzil
+66|Telefon
+67|Bonus vaucherlari qabul qilinmaydi
+68|Ish vaqti
+69|Yopiq
+70|Xizmat narxi
+71|Jami
+72|Xizmatga buyurtma berish
+73|So‘rov yuborish uchun tizimga kiring. Vaqt va yakuniy narxni ijrochi tasdiqlaydi.
+74|Kirib, so‘rov yuborish
+75|Hisob yaratish
+76|Vaucher kodi
+77|Qulay sana va vaqt
+78|Faqat ijrochi qabul qilgandan keyin unga ko‘rsatiladi.
+79|Izoh
+80|Avtomobil, davlat raqami va boshqa muhim ma’lumotlar
+81|Vaucher kodi
+82|So‘rov yuborish
+83|So‘rov yuborish uchun pul yechilmaydi. Yakuniy narxni ijrochi belgilaydi.
+84|So‘rov yuborildi
+85|Ijrochi topilmadi
+86|Ijrochi
+87|Xizmatlar ro‘yxati bo‘sh
+88|Hozircha vaucherlar yo‘q
+89|Birinchi mukofotni olish uchun mos xizmatni yakunlang.
+90|Vaucherlar qanday ishlaydi
+91|Ijrochi mos so‘rovni bajarilgan deb belgilaganda vaucherlar avtomatik beriladi.
+92|Har bir vaucherning noyob kodi bor, bir marta ishlaydi va ko‘rsatilgan sanada tugaydi.
+93|Vaucherlar faqat ishtirokchi ijrochilarda amal qiladi va AVENTO serverlarida tekshiriladi.
+94|So‘rov rad etilsa yoki bekor qilinsa, vaucher sizga qaytariladi.
+95|Sizning vaucherlaringiz
+96|Elektron pochta
+97|Parol
+98|AVENTO’da yangimisiz?
+99|Ro‘yxatdan o‘tish yopiq
+100|Yangi hisoblar vaqtincha mavjud emas.
+101|To‘liq ism
+102|Kamida 10 ta belgi, harf va raqamlar bilan.
+103|Hisob yaratish
+104|Allaqachon ro‘yxatdan o‘tganmisiz?
+105|So‘rovlar
+106|Vaucherlar
+107|Profil
+108|Mavjud emas
+109|Olib tashlash
+110|Savat bo‘sh
+111|Katalogdan xizmatlarni qo‘shing, so‘ng har biri uchun so‘rov yuboring.
+112|Hozircha so‘rovlar yo‘q
+113|Xizmat toping va birinchi so‘rovni yuboring.
+114|Hech narsa saqlanmagan
+115|Xizmatlarni keyinroq solishtirish uchun saqlang.
+116|Hisob
+117|Ma’lumotlaringiz
+118|O‘zgarishlarni saqlash
+119|Profil yangilandi
+120|Parolni o‘zgartirish
+121|Joriy parol
+122|Yangi parol
+123|Parolni yangilash
+124|Parol yangilandi
+125|Chiqish
+126|So‘rov topilmadi
+127|Mening so‘rovlarim
+128|So‘rovingiz yuborildi. Ijrochi uni ko‘rib chiqib, tasdiqlaydi.
+129|Ijrochi so‘rovingizni qabul qildi va siz bilan bog‘lanishi mumkin.
+130|So‘rov bajarildi. Mukofot uchun vaucherlaringizni tekshiring.
+131|Ijrochi bu so‘rovni qabul qila olmadi. Ishlatilgan vaucher qaytarildi.
+132|Siz bu so‘rovni bekor qildingiz.
+133|Qulay vaqt
+134|Sizning izohingiz
+135|Ijrochi izohi
+136|Yuborilgan
+137|Jarayon
+138|So‘rov bekor qilinsinmi? Qo‘llangan vaucher qaytariladi.
+139|So‘rovni bekor qilish
+140|So‘rov bekor qilindi
+141|Serverga ulanib bo‘lmadi
+142|Birozdan so‘ng qayta urinib ko‘ring.
+146|Moslashuvchan
+147|Yakshanba
+148|Dushanba
+149|Seshanba
+150|Chorshanba
+151|Payshanba
+152|Juma
+153|Shanba
+154|Qabul qilingan
+155|Bajarilgan
+156|Rad etilgan
+157|Bekor qilingan
+158|Faol
+159|Tasdiqlangan
+160|Ko‘rib chiqilmoqda
+161|To‘xtatilgan
+162|O‘chirilgan
+163|Ishlatilgan
+164|Muddati o‘tgan
+165|Bekor qilingan
+166|Nofaol
+167|Amal qiladi
+168|Bu yerda amal qilmaydi
+169|So‘rov bajarilmadi
+170|Tarmoq xatosi. Ulanishni tekshiring.
+171|Yuklanmoqda
+172|Nimadir noto‘g‘ri ketdi
+173|Iltimos, qayta urinib ko‘ring.
+174|Yangilash
+175|Yopish
+176|Bekor qilish
+177|Tasdiqlash
+178|Ishonchingiz komilmi?
+179|Nusxalash
+180|Nusxalandi
+181|Nusxalab bo‘lmadi
+183|Umumiy ko‘rinish
+184|Xizmatlar va narxlar
+185|Ish jadvali
+186|Vaucherni tekshirish
+187|Kompaniya profili
+188|AVENTO Hamkor
+189|Hamkor
+190|Kompaniyangiz AVENTO tasdig‘ini kutmoqda. Xizmatlar va ish vaqtini hozirdanoq sozlashingiz mumkin — tasdiqlangach mijozlar ularni ko‘radi.
+191|Kompaniyangiz to‘xtatilgan. AVENTO yordam xizmatiga murojaat qiling.
+192|Ko‘rish →
+193|Yangi so‘rovlar
+194|Daromad (bajarilganlar)
+195|Qabul qilingan vaucherlar
+196|Qabul qilish ulushi
+197|So‘nggi 30 kundagi so‘rovlar
+198|Bugun
+199|Yaqin bronlar
+200|Belgilangan vaqtli qabul qilingan bronlar yo‘q.
+201|Eng yaxshi xizmatlar
+202|Xizmat
+203|Daromad
+204|Barchasi
+205|Yangi
+206|So‘rov
+207|Mijoz
+208|Holat
+209|Qabul qilish
+210|Rad etish
+211|Bu bo‘limda so‘rovlar yo‘q
+212|So‘rov qabul qilindi
+213|Bajarilgan deb belgilandi
+214|So‘rov rad etildi
+215|So‘rovni rad etish
+216|Bajarilgan deb belgilash
+217|Bajarildi deb belgilash
+218|Xizmat ko‘rsatilganini tasdiqlang. Mijoz mukofot vaucheri olishi mumkin.
+219|Mijoz sizning izohingizni ko‘radi.
+220|Mijozga izoh
+221|Barcha so‘rovlar
+222|Raqam
+223|Qabul qilgandan keyin ko‘rsatiladi
+224|Vaucher
+225|Mijoz to‘laydi
+226|Qabul qilingan sana
+227|Vaucher qo‘llangan. Mijozdan yuqoridagi summani oling.
+228|Tarix
+229|Xizmatni tahrirlash
+230|Xizmat qo‘shish
+231|Nomi
+232|Davomiyligi (daqiqa)
+233|Narx turi
+234|Qat’iy narx
+235|Dan boshlab
+236|Tavsif
+237|Mijozlarga ko‘rinadi
+238|Xizmat yangilandi
+239|Xizmat qo‘shildi
+240|Tahrirlash
+241|Xizmat yashirildi (so‘rovlar tarixi bor)
+242|Xizmat o‘chirildi
+243|Hozircha xizmatlar yo‘q. Marketpleysda ko‘rinish uchun birinchisini qo‘shing.
+244|Kun
+245|Ochilish
+246|Yopilish
+247|Mijozlar faqat shu haftalik ish vaqti ichida vaqt tanlay oladi. Istalgan vaqtga so‘rov qabul qilish uchun ro‘yxatni bo‘sh qoldiring (vaqtni mijoz bilan kelishasiz).
+248|Ish vaqtini qo‘shish
+249|Jadval saqlandi
+250|Belgilangan maydonlarni tekshiring
+251|Har bir oraliqda to‘g‘ri vaqt bo‘lishi, yopilish ochilishdan keyin bo‘lishi kerak.
+252|Jadvalni saqlash
+253|Mijoz ko‘rsatgan kodni kiriting. AVENTO uni serverda tekshiradi va kompaniyangizda amal qilishini bildiradi. Vaucher so‘rov yuborilganda qo‘llanadi va qayta ishlatilmaydi.
+254|Tekshirish
+255|Allaqachon ishlatilgan
+256|Chegirma
+257|Tugash muddati
+258|Ishlatilgan so‘rov
+259|Vaucher kompaniyangizda amal qiladi. Mijoz uni AVENTO orqali so‘rov yuborishda qo‘llashi kerak.
+260|Vaucher cheklangan va kompaniyangizda amal qilmaydi. Umumiy vaucherlarni qabul qilish uchun kompaniya profilida bonus dasturida ishtirokni yoqing.
+261|Bunday kodli vaucher yo‘q.
+262|Kompaniya nomi
+263|Manzil
+264|Veb-sayt
+265|AVENTO Rewards vaucherlarini qabul qilish
+266|Ishtirokchi kompaniyalarni bonus vaucherli mijozlar tanlashi mumkin. Siz so‘rovda ko‘rsatilgan chegirmani berishga rozi bo‘lasiz.
+267|Profilni saqlash
+268|Profil saqlandi
+269|Ismingiz
+270|Kompaniyani ro‘yxatdan o‘tkazish
+271|Hamkor sifatida kirish
+272|Kompaniyangizni ro‘yxatdan o‘tkazing
+273|Xizmatlaringizni joylashtiring va AVENTO mijozlaridan so‘rovlar qabul qiling. Yangi kompaniyalar marketpleysda paydo bo‘lishidan oldin tekshiriladi.
+274|Marketpleysga qaytish
+458|katalogdagi xizmat
+459|toifa
+460|aksiya amalda
+461|aksiya amalda
+462|Sozlamalar
+463|Mavzu
+464|Yorug‘
+465|Qorong‘i
+466|Til
+467|Qurilma tili
+468|Matn o‘lchami
+469|Shrift
+470|Sayt shrifti
+471|Qurilma shrifti
+472|Standart sozlamalarga qaytarish
+473|Sug‘urta
+474|Texnik ko‘rik
+475|Avtomobil ta’miri
+476|Avtoyuvish
+477|Shinomontaj
+478|Yo‘lda yordam
+479|Detailing
+480|Tashqi va ichki yuvish
+481|Shinalarni o‘rnatish, balanslash va saqlash
+482|Evakuator va yo‘ldagi yordam
+483|Jilolash, qoplama va tiklash
+484|Mustaqil ijrochilarning avtoxizmatlari — bir joyda.
+485|Sug‘urta, ta’mir, texnik ko‘rik va boshqalar bo‘yicha mustaqil ijrochilarni solishtiring. AVENTO orqali bitta so‘rov yuboring va uni bajarilgunga qadar kuzating.
+486|AVENTO haqida
+487|AVENTO — avtomobil xizmatlari marketpleysi. Xizmatlarni o‘zimiz ko‘rsatmaymiz: mustaqil ijrochilar xizmat va narxlarni joylashtiradi, siz esa bitta hisob orqali ularga so‘rov yuborasiz.
+488|Mustaqil ijrochilar
+489|Har bir ijrochi katalogda paydo bo‘lishidan oldin AVENTO tomonidan tekshiriladi.
+490|Bitta so‘rov — nazorat ostida
+491|So‘rov yuboring, holatini kuzating va qabul qilingach ijrochi aloqa ma’lumotlarini oling.
+492|Ma’lumotlaringiz faqat sizniki
+493|Ijrochilar telefoningiz va to‘liq ismingizni faqat so‘rovingizni qabul qilgandan keyin ko‘radi.
+494|AVENTO qanday ishlaydi
+495|Toping
+496|Tasdiqlangan ijrochilarni ko‘ring, xizmat va narxlarni solishtiring.
+498|Qulay vaqtni ko‘rsatib so‘rov yuboring. Ijrochi uni tasdiqlaydi.
+499|Bajarilgan xizmatlar boshqa AVENTO hamkorlarida vaucher keltirishi mumkin.
+500|AVENTO bonuslari
+501|Mos xizmatni yakunlang va ishtirokchi hamkorlarda bir martalik vaucher oling.
+502|AVENTO — marketpleys. Xizmatlarni narx va jadvalini o‘zlari belgilaydigan mustaqil hamkorlar ko‘rsatadi.
+503|AVENTO mijozlarni mustaqil xizmat ko‘rsatuvchilar bilan bog‘laydi.
+504|{0} ta natija
+505|{0} ta natija
+506|{0} gacha
+507|Vaucher {0}
+508|{0} dan
+509|Mavjud xizmatlarning taxminiy jami summasi: {0}. Har bir xizmat ijrochiga alohida so‘rov sifatida yuboriladi, yakuniy narxni ijrochi tasdiqlaydi.
+510|Kutayotgan yangi so‘rovlar: {0}.
+511|Kutayotgan yangi so‘rovlar: {0}.
+512|Kunlik so‘rovlar, jami {0} ta
+513|Narx ({0})
+514|“{0}” olib tashlansinmi? So‘rovlari bo‘lsa, u o‘chirilmay, yashiriladi.
+527|AVENTO | Avtomobil xizmatlari marketpleysi
+528|{0} daq.
+529|(majburiy emas)
+530|yuborilgan
+531|qabul qilingan
+532|{0} daq.
+533|Ijrochilarni solishtiring va bitta so‘rov yuboring.
+534|AVENTO — marketpleys. Mustaqil ijrochilar xizmat va narxlarni belgilaydi, siz bitta so‘rov yuborasiz.
+535|Paydo bo‘lishidan oldin AVENTO tekshiradi.
+536|Bitta so‘rov — holatini kuzating.
+537|Ijrochi ma’lumotlaringizni faqat qabul qilgach ko‘radi.
+538|Xizmatlarni ko‘ring va solishtiring.
+539|So‘rov yuboring. Ijrochi tasdiqlaydi.
+540|Boshqa hamkorlarda vaucherlar oling.
+541|Xizmatni yakunlang — bir martalik vaucher oling.
+542|Xizmatlarni mustaqil hamkorlar ko‘rsatadi.
+543|Mustaqil ijrochilarning avtoxizmatlari — bir joyda.
+544|So‘rov yuborish uchun kiring.
+545|Bepul. Yakuniy narxni ijrochi belgilaydi.
+546|Hech narsa topilmadi. Filtrlarni o‘zgartiring.
+547|Katalogdan xizmatlarni qo‘shing.
+548|Taxminiy jami: {0}
+549|Yangiliklar
+550|Barcha yangiliklar
+551|Matbuot markazi
+552|Pauza
+553|Davom ettirish
+554|{0}-yangilikka o‘tish
+555|Hozircha yangiliklar yo‘q
+556|Yangilik topilmadi
+557|Yangilik qo‘shish
+558|Yangilikni tahrirlash
+559|Yangilik o‘chirildi
+560|Muqova rasmi
+561|E’lon sanasi
+562|Joriy rasmni saqlash uchun bo‘sh qoldiring.
+563|JPG, PNG yoki WebP. Gorizontal rasm ma’qul.
+564|JPG, PNG yoki WebP rasm tanlang
+565|Kelajakdagi sana tanlansa, yangilik o‘sha kuni chiqadi.

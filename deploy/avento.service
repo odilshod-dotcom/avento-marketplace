@@ -1,0 +1,26 @@
+[Unit]
+Description=AVENTO marketplace
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=avento
+Group=avento
+WorkingDirectory=/opt/avento
+EnvironmentFile=/etc/avento/avento.env
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=3
+# Hardening: the app may only write to its data and backup folders
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/avento /var/backups/avento
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

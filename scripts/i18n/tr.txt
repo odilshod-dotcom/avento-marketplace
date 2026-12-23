@@ -1,0 +1,366 @@
+0|Ana sayfa
+1|Hizmetler
+2|Ödüller
+3|Ana
+4|İş ortakları için
+5|Hizmet ara
+6|Destekle iletişime geç
+7|Destek
+8|Sepet
+9|Açık temaya geç
+10|Koyu temaya geç
+11|Giriş yap
+12|Menü
+13|Alt bilgi
+14|Sayfa bulunamadı
+15|Aradığınız sayfa mevcut değil.
+16|Ana sayfaya dön
+17|Sepetten çıkarıldı
+18|Sepete eklendi
+19|Sepette
+20|Sepete ekle
+21|Kaydedilenler
+22|Kaydet
+23|Kategori
+24|Tüm kategoriler
+25|Ara
+26|Hizmet kategorileri
+27|Göz at
+28|Süresiz
+29|Araç hizmetleri pazaryeri
+30|Kataloğu aç
+31|Hakkımızda
+32|Kampanyalar
+33|İş ortaklarımızdan güncel teklifler
+34|Öne çıkan hizmetler
+35|En çok talep edilen hizmetler
+36|Henüz hizmet yok
+37|Onaylı iş ortakları yakında burada görünecek.
+38|Kategoriler
+39|Aracınızın neye ihtiyacı olduğunu seçin
+40|Önceki
+41|Sonraki
+42|Ödüller nasıl çalışır
+43|Filtreler
+44|Şehir
+45|Herhangi bir şehir
+46|En az
+47|En çok
+48|Ödül kuponlarını kabul eder
+49|Uygula
+50|Sıfırla
+51|Sırala
+52|Önce en yeni
+53|Fiyat: düşükten yükseğe
+54|Fiyat: yüksekten düşüğe
+55|Tüm hizmetler
+56|Henüz burada bir şey yok
+57|Bu filtrelere uyan sağlayıcı yok. Başka bir kategori deneyin veya filtreleri temizleyin.
+58|Tüm hizmetleri göster
+59|Hizmet bulunamadı
+60|Kaldırılmış olabilir.
+61|Hizmetlere göz at
+62|Sağlayıcı:
+63|Fiyat
+64|Süre
+65|Konum
+66|Telefon
+67|Ödül kuponu kabul etmez
+68|Çalışma saatleri
+69|Kapalı
+70|Hizmet fiyatı
+71|Toplam
+72|Bu hizmeti talep et
+73|Talep göndermek için giriş yapın. Saati ve nihai fiyatı sağlayıcı onaylar.
+74|Talep için giriş yap
+75|Hesap oluştur
+76|Kupon kodu
+77|Tercih edilen tarih ve saat
+78|Yalnızca sağlayıcı kabul ettikten sonra paylaşılır.
+79|Notlar
+80|Araç, plaka, ilgili her şey
+81|Kupon kodu
+82|Talebi gönder
+83|Talep göndermek ücret kesmez. Nihai fiyatı sağlayıcı belirler.
+84|Talep gönderildi
+85|Sağlayıcı bulunamadı
+86|Sağlayıcı
+87|Listelenen hizmet yok
+88|Henüz kupon yok
+89|İlk ödülünüzü kazanmak için uygun bir hizmeti tamamlayın.
+90|Kuponlar nasıl çalışır
+91|Sağlayıcı uygun bir talebi tamamlandı olarak işaretlediğinde kuponlar otomatik olarak verilir.
+92|Her kuponun benzersiz bir kodu vardır, bir kez kullanılır ve gösterilen tarihte sona erer.
+93|Kuponlar yalnızca katılımcı sağlayıcılarda geçerlidir ve AVENTO sunucularında doğrulanır.
+94|Bir talep reddedilir veya iptal edilirse kupon size iade edilir.
+95|Kuponlarınız
+96|E-posta
+97|Parola
+98|AVENTO’da yeni misiniz?
+99|Kayıt kapalı
+100|Yeni hesaplar geçici olarak kullanılamıyor.
+101|Ad soyad
+102|En az 10 karakter, harf ve rakam içermeli.
+103|Hesap oluştur
+104|Zaten kayıtlı mısınız?
+105|Talepler
+106|Kuponlar
+107|Profil
+108|Kullanılamıyor
+109|Kaldır
+110|Sepetiniz boş
+111|Katalogdan hizmet ekleyin, ardından her biri için talep gönderin.
+112|Henüz talep yok
+113|Bir hizmet bulun ve ilk talebinizi gönderin.
+114|Kaydedilen bir şey yok
+115|Hizmetleri daha sonra karşılaştırmak için kaydedin.
+116|Hesap
+117|Bilgileriniz
+118|Değişiklikleri kaydet
+119|Profil güncellendi
+120|Parolayı değiştir
+121|Mevcut parola
+122|Yeni parola
+123|Parolayı güncelle
+124|Parola güncellendi
+125|Çıkış yap
+126|Talep bulunamadı
+127|Taleplerim
+128|Talebiniz gönderildi. Sağlayıcı inceleyip onaylayacak.
+129|Sağlayıcı talebinizi kabul etti ve sizinle iletişime geçebilir.
+130|Bu talep tamamlandı. Ödül için kuponlarınıza bakın.
+131|Sağlayıcı bu talebi üstlenemedi. Kullandığınız kupon iade edildi.
+132|Bu talebi iptal ettiniz.
+133|Tercih edilen saat
+134|Notunuz
+135|Sağlayıcı notu
+136|Gönderildi
+137|İlerleme
+138|Bu talep iptal edilsin mi? Uyguladığınız kupon iade edilecek.
+139|Talebi iptal et
+140|Talep iptal edildi
+141|Sunucuya ulaşılamıyor
+142|Lütfen birazdan tekrar deneyin.
+146|Esnek
+147|Pazar
+148|Pazartesi
+149|Salı
+150|Çarşamba
+151|Perşembe
+152|Cuma
+153|Cumartesi
+154|Kabul edildi
+155|Tamamlandı
+156|Reddedildi
+157|İptal edildi
+158|Etkin
+159|Onaylandı
+160|İnceleniyor
+161|Askıya alındı
+162|Devre dışı
+163|Kullanıldı
+164|Süresi doldu
+165|İptal edildi
+166|Etkin değil
+167|Geçerli
+168|Burada geçerli değil
+169|İstek başarısız oldu
+170|Ağ hatası. Bağlantınızı kontrol edin.
+171|Yükleniyor
+172|Bir şeyler ters gitti
+173|Lütfen tekrar deneyin.
+174|Yenile
+175|Kapat
+176|Vazgeç
+177|Onayla
+178|Emin misiniz?
+179|Kopyala
+180|Kopyalandı
+181|Kopyalanamadı
+183|Genel bakış
+184|Hizmetler ve fiyatlar
+185|Müsaitlik
+186|Kuponu doğrula
+187|İşletme profili
+188|AVENTO İş Ortağı
+189|İş ortağı
+190|İşletmeniz AVENTO onayını bekliyor. Hizmetlerinizi ve çalışma saatlerinizi şimdiden ayarlayabilirsiniz; onaydan sonra müşterilere görünür olurlar.
+191|İşletmeniz askıya alındı. AVENTO desteğiyle iletişime geçin.
+192|Şimdi incele →
+193|Yeni talepler
+194|Gelir (tamamlanan)
+195|Kabul edilen kuponlar
+196|Kabul oranı
+197|Son 30 günün talepleri
+198|Bugün
+199|Yaklaşan randevular
+200|Saati belirlenmiş kabul edilmiş randevu yok.
+201|En iyi hizmetler
+202|Hizmet
+203|Gelir
+204|Tümü
+205|Yeni
+206|Talep
+207|Müşteri
+208|Durum
+209|Kabul et
+210|Reddet
+211|Bu görünümde talep yok
+212|Talep kabul edildi
+213|Tamamlandı olarak işaretlendi
+214|Talep reddedildi
+215|Talebi reddet
+216|Tamamlandı olarak işaretle
+217|Tamamlandı olarak işaretle
+218|Hizmetin verildiğini onaylayın. Müşteri ödül kuponu alabilir.
+219|Müşteri notunuzu görecek.
+220|Müşteriye not
+221|Tüm talepler
+222|Referans
+223|Kabul ettikten sonra gösterilir
+224|Kupon
+225|Müşteri öder
+226|Alındı
+227|Bir kupon uygulandı. Müşteriden yukarıdaki tutarı tahsil edin.
+228|Geçmiş
+229|Hizmeti düzenle
+230|Hizmet ekle
+231|Başlık
+232|Süre (dakika)
+233|Fiyat türü
+234|Sabit fiyat
+235|Başlangıç fiyatı
+236|Açıklama
+237|Müşterilere görünür
+238|Hizmet güncellendi
+239|Hizmet eklendi
+240|Düzenle
+241|Hizmet gizlendi (talep geçmişi var)
+242|Hizmet silindi
+243|Henüz hizmet yok. Pazaryerinde görünmek için ilk hizmetinizi ekleyin.
+244|Gün
+245|Açılış
+246|Kapanış
+247|Müşteriler yalnızca bu haftalık çalışma saatleri içinde saat talep edebilir. Her saat için talep kabul etmek üzere listeyi boş bırakın (saati müşteriyle netleştirirsiniz).
+248|Çalışma saati ekle
+249|Müsaitlik kaydedildi
+250|Lütfen vurgulanan alanları kontrol edin
+251|Her aralık için geçerli saatler gerekir ve kapanış açılıştan sonra olmalıdır.
+252|Müsaitliği kaydet
+253|Müşterinin gösterdiği kodu girin. AVENTO kodu sunucuda kontrol eder ve işletmenizde geçerli olup olmadığını söyler. Kuponlar talep gönderilirken uygulanır ve yeniden kullanılamaz.
+254|Doğrula
+255|Zaten kullanıldı
+256|İndirim
+257|Son kullanma
+258|Kullanıldığı talep
+259|Bu kupon işletmenizde geçerli. Müşteri, AVENTO üzerinden talep gönderirken uygulamalıdır.
+260|Bu kupon kısıtlı ve işletmenizde kullanılamaz. Genel kuponları kabul etmek için işletme profilinizde Ödüller katılımını etkinleştirin.
+261|Bu koda sahip kupon yok.
+262|İşletme adı
+263|Adres
+264|Web sitesi
+265|AVENTO Rewards kuponlarını kabul et
+266|Katılımcı işletmeler ödül kuponu olan müşteriler tarafından seçilebilir. Talepte gösterilen indirimi uygulamayı kabul edersiniz.
+267|Profili kaydet
+268|Profil kaydedildi
+269|Adınız
+270|İşletmeyi kaydet
+271|İş ortağı girişi
+272|İşletmenizi kaydedin
+273|Hizmetlerinizi listeleyin ve AVENTO müşterilerinden talep alın. Yeni işletmeler pazaryerinde görünmeden önce incelenir.
+274|Pazaryerine dön
+458|katalogdaki hizmet
+459|kategori
+460|kampanya sürüyor
+461|kampanya sürüyor
+462|Ayarlar
+463|Tema
+464|Açık
+465|Koyu
+466|Dil
+467|Cihaz dili
+468|Yazı boyutu
+469|Yazı tipi
+470|Site yazı tipi
+471|Cihaz yazı tipi
+472|Varsayılanlara sıfırla
+473|Sigorta
+474|Araç kontrolü
+475|Araç tamiri
+476|Oto yıkama
+477|Lastik hizmetleri
+478|Yol yardımı
+479|Detaylı temizlik
+480|Dış ve iç yıkama
+481|Lastik takma, balans ve saklama
+482|Çekici ve yol yardımı
+483|Cilalama, kaplama ve restorasyon
+484|Bağımsız sağlayıcıların araç hizmetleri, tek yerde.
+485|Sigorta, onarım, araç kontrolü ve daha fazlası için bağımsız sağlayıcıları karşılaştırın. AVENTO üzerinden tek bir talep gönderin ve tamamlanana kadar takip edin.
+486|AVENTO hakkında
+487|AVENTO bir araç hizmetleri pazaryeridir. Hizmetleri biz vermiyoruz: bağımsız sağlayıcılar hizmetlerini ve fiyatlarını yayınlar, siz de tek hesapla onlara talep gönderirsiniz.
+488|Bağımsız sağlayıcılar
+489|Her sağlayıcı kataloğda görünmeden önce AVENTO tarafından incelenir.
+490|Tek talep, takipli
+491|Talep gönderin, durumunu izleyin ve kabul edildiğinde sağlayıcının iletişim bilgilerini alın.
+492|Verileriniz size ait
+493|Sağlayıcılar telefonunuzu ve tam adınızı yalnızca talebinizi kabul ettikten sonra görür.
+494|AVENTO nasıl çalışır
+495|Bulun
+496|Onaylı sağlayıcılara göz atın, hizmet ve fiyatları karşılaştırın.
+498|Tercih ettiğiniz saatle talep gönderin. Sağlayıcı onaylar.
+499|Tamamlanan hizmetler diğer AVENTO iş ortaklarında kupon kazandırabilir.
+500|AVENTO Rewards
+501|Uygun bir hizmeti tamamlayın ve katılımcı iş ortakları için tek kullanımlık kupon kazanın.
+502|AVENTO bir pazaryeridir. Hizmetleri, fiyat ve müsaitliğini kendileri belirleyen bağımsız iş ortakları verir.
+503|AVENTO, müşterileri bağımsız hizmet sağlayıcılarla buluşturur.
+504|{0} sonuç
+505|{0} sonuç
+506|{0} tarihine kadar
+507|Kupon {0}
+508|{0} başlangıç
+509|Mevcut hizmetlerin tahmini toplamı: {0}. Her hizmet sağlayıcısına ayrı talep olarak gönderilir ve nihai fiyatı sağlayıcı onaylar.
+510|Bekleyen {0} yeni talebiniz var.
+511|Bekleyen {0} yeni talebiniz var.
+512|Günlük talepler, toplam {0}
+513|Fiyat ({0})
+514|“{0}” kaldırılsın mı? Talepleri varsa silinmek yerine gizlenir.
+527|AVENTO | Araç hizmetleri pazaryeri
+528|{0} dakika
+529|(isteğe bağlı)
+530|gönderildi
+531|kabul edildi
+532|{0} dk
+533|Sağlayıcıları karşılaştırın ve tek bir talep gönderin.
+534|AVENTO bir pazaryeridir. Bağımsız sağlayıcılar hizmet ve fiyatları belirler; siz tek bir talep gönderirsiniz.
+535|Yayınlanmadan önce AVENTO tarafından incelenir.
+536|Tek talep, durumu takip edin.
+537|Sağlayıcılar bilgilerinizi yalnızca kabul ettikten sonra görür.
+538|Hizmetlere göz atın ve karşılaştırın.
+539|Talep gönderin. Sağlayıcı onaylar.
+540|Diğer iş ortaklarında kupon kazanın.
+541|Hizmeti tamamlayın, tek kullanımlık kupon alın.
+542|Hizmetleri bağımsız iş ortakları verir.
+543|Bağımsız sağlayıcıların araç hizmetleri, tek yerde.
+544|Talep göndermek için giriş yapın.
+545|Ücretsiz. Nihai fiyatı sağlayıcı belirler.
+546|Sonuç yok. Filtreleri değiştirin.
+547|Katalogdan hizmet ekleyin.
+548|Tahmini toplam: {0}
+549|Haberler
+550|Tüm haberler
+551|Basın merkezi
+552|Duraklat
+553|Oynat
+554|{0}. habere git
+555|Henüz haber yok
+556|Haber bulunamadı
+557|Haber ekle
+558|Haberi düzenle
+559|Haber silindi
+560|Kapak görseli
+561|Yayın tarihi
+562|Mevcut görseli korumak için boş bırakın.
+563|JPG, PNG veya WebP. Yatay görsel önerilir.
+564|JPG, PNG veya WebP görsel kullanın
+565|İleri bir tarih seçilirse haber o güne kadar gizli kalır.

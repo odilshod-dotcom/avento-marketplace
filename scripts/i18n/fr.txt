@@ -1,0 +1,366 @@
+0|Accueil
+1|Services
+2|Récompenses
+3|Principal
+4|Pour les partenaires
+5|Rechercher des services
+6|Contacter le support
+7|Support
+8|Panier
+9|Passer au thème clair
+10|Passer au thème sombre
+11|Se connecter
+12|Menu
+13|Pied de page
+14|Page introuvable
+15|La page que vous cherchez n’existe pas.
+16|Retour à l’accueil
+17|Retiré du panier
+18|Ajouté au panier
+19|Dans le panier
+20|Ajouter au panier
+21|Enregistrés
+22|Enregistrer
+23|Catégorie
+24|Toutes les catégories
+25|Rechercher
+26|Catégories de services
+27|Parcourir
+28|En continu
+29|Place de marché de services automobiles
+30|Ouvrir le catalogue
+31|À propos
+32|Promotions
+33|Offres en cours de nos partenaires
+34|Services phares
+35|Les services les plus demandés
+36|Aucun service pour l’instant
+37|Les partenaires approuvés apparaîtront bientôt ici.
+38|Catégories
+39|Choisissez ce dont votre voiture a besoin
+40|Précédent
+41|Suivant
+42|Comment fonctionnent les récompenses
+43|Filtres
+44|Ville
+45|Toutes les villes
+46|Min
+47|Max
+48|Accepte les bons de récompense
+49|Appliquer
+50|Réinitialiser
+51|Trier
+52|Plus récents d’abord
+53|Prix : croissant
+54|Prix : décroissant
+55|Tous les services
+56|Rien ici pour l’instant
+57|Aucun prestataire ne correspond à ces filtres. Essayez une autre catégorie ou effacez les filtres.
+58|Afficher tous les services
+59|Service introuvable
+60|Il a peut-être été supprimé.
+61|Parcourir les services
+62|Proposé par
+63|Prix
+64|Durée
+65|Lieu
+66|Téléphone
+67|N’accepte pas les bons de récompense
+68|Horaires d’ouverture
+69|Fermé
+70|Prix du service
+71|Total
+72|Demander ce service
+73|Connectez-vous pour envoyer une demande. Le prestataire confirme l’heure et le prix final.
+74|Se connecter pour demander
+75|Créer un compte
+76|Code du bon
+77|Date et heure souhaitées
+78|Partagé avec le prestataire uniquement après son acceptation.
+79|Notes
+80|Véhicule, plaque d’immatriculation, toute information utile
+81|Code du bon
+82|Envoyer la demande
+83|Envoyer une demande n’entraîne aucun débit. Le prestataire fixe le prix final.
+84|Demande envoyée
+85|Prestataire introuvable
+86|Prestataire
+87|Aucun service listé
+88|Aucun bon pour l’instant
+89|Terminez un service éligible pour gagner votre première récompense.
+90|Comment fonctionnent les bons
+91|Les bons sont émis automatiquement lorsqu’un prestataire marque une demande éligible comme terminée.
+92|Chaque bon a un code unique, ne sert qu’une fois et expire à la date indiquée.
+93|Les bons ne sont valables que chez les prestataires participants et sont vérifiés par les serveurs d’AVENTO.
+94|Si une demande est refusée ou annulée, le bon vous est restitué.
+95|Vos bons
+96|E-mail
+97|Mot de passe
+98|Nouveau sur AVENTO ?
+99|Inscriptions fermées
+100|Les nouveaux comptes sont temporairement indisponibles.
+101|Nom complet
+102|Au moins 10 caractères, avec lettres et chiffres.
+103|Créer un compte
+104|Déjà inscrit ?
+105|Demandes
+106|Bons
+107|Profil
+108|Indisponible
+109|Retirer
+110|Votre panier est vide
+111|Ajoutez des services depuis le catalogue, puis envoyez une demande pour chacun.
+112|Aucune demande pour l’instant
+113|Trouvez un service et envoyez votre première demande.
+114|Rien d’enregistré
+115|Enregistrez des services pour les comparer plus tard.
+116|Compte
+117|Vos informations
+118|Enregistrer les modifications
+119|Profil mis à jour
+120|Changer le mot de passe
+121|Mot de passe actuel
+122|Nouveau mot de passe
+123|Mettre à jour le mot de passe
+124|Mot de passe mis à jour
+125|Se déconnecter
+126|Demande introuvable
+127|Mes demandes
+128|Votre demande a été envoyée. Le prestataire l’examinera et la confirmera.
+129|Le prestataire a accepté votre demande et peut vous contacter.
+130|Cette demande est terminée. Consultez vos bons pour une éventuelle récompense.
+131|Le prestataire n’a pas pu prendre cette demande. Le bon utilisé a été restitué.
+132|Vous avez annulé cette demande.
+133|Heure souhaitée
+134|Votre note
+135|Note du prestataire
+136|Envoyée
+137|Progression
+138|Annuler cette demande ? Le bon appliqué vous sera restitué.
+139|Annuler la demande
+140|Demande annulée
+141|Impossible de joindre le serveur
+142|Veuillez réessayer dans un instant.
+146|Flexible
+147|Dimanche
+148|Lundi
+149|Mardi
+150|Mercredi
+151|Jeudi
+152|Vendredi
+153|Samedi
+154|Acceptée
+155|Terminée
+156|Refusée
+157|Annulée
+158|Actif
+159|Approuvé
+160|En cours d’examen
+161|Suspendu
+162|Désactivé
+163|Utilisé
+164|Expiré
+165|Révoqué
+166|Inactif
+167|Valide
+168|Non valable ici
+169|La requête a échoué
+170|Erreur réseau. Vérifiez votre connexion.
+171|Chargement
+172|Une erreur s’est produite
+173|Veuillez réessayer.
+174|Recharger
+175|Fermer
+176|Annuler
+177|Confirmer
+178|Êtes-vous sûr ?
+179|Copier
+180|Copié
+181|Échec de la copie
+183|Aperçu
+184|Services et tarifs
+185|Disponibilités
+186|Vérifier un bon
+187|Profil de l’entreprise
+188|AVENTO Partenaire
+189|Partenaire
+190|Votre entreprise attend l’approbation d’AVENTO. Vous pouvez déjà configurer vos services et horaires ; ils seront visibles des clients après approbation.
+191|Votre entreprise est suspendue. Contactez le support AVENTO.
+192|Voir maintenant →
+193|Nouvelles demandes
+194|Chiffre d’affaires (terminées)
+195|Bons honorés
+196|Taux d’acceptation
+197|Demandes des 30 derniers jours
+198|Aujourd’hui
+199|Réservations à venir
+200|Aucune réservation acceptée avec horaire prévu.
+201|Services principaux
+202|Service
+203|Chiffre d’affaires
+204|Toutes
+205|Nouvelles
+206|Demande
+207|Client
+208|Statut
+209|Accepter
+210|Refuser
+211|Aucune demande dans cette vue
+212|Demande acceptée
+213|Marquée comme terminée
+214|Demande refusée
+215|Refuser la demande
+216|Marquer comme terminée
+217|Marquer comme terminée
+218|Confirmez que le service a été rendu. Le client peut recevoir un bon de récompense.
+219|Le client verra votre note.
+220|Note au client
+221|Toutes les demandes
+222|Référence
+223|Affiché après acceptation
+224|Bon
+225|Le client paie
+226|Reçue
+227|Un bon a été appliqué. Facturez au client le montant ci-dessus.
+228|Historique
+229|Modifier le service
+230|Ajouter un service
+231|Titre
+232|Durée (minutes)
+233|Type de prix
+234|Prix fixe
+235|À partir de
+236|Description
+237|Visible par les clients
+238|Service mis à jour
+239|Service ajouté
+240|Modifier
+241|Service masqué (il a un historique de demandes)
+242|Service supprimé
+243|Aucun service. Ajoutez le premier pour apparaître sur la place de marché.
+244|Jour
+245|Ouvre
+246|Ferme
+247|Les clients ne peuvent demander que des créneaux dans ces horaires hebdomadaires. Laissez la liste vide pour accepter des demandes à toute heure (vous confirmerez l’heure avec le client).
+248|Ajouter des horaires
+249|Disponibilités enregistrées
+250|Veuillez vérifier les champs en surbrillance
+251|Chaque plage doit avoir des heures valides, et la fermeture doit suivre l’ouverture.
+252|Enregistrer les disponibilités
+253|Saisissez le code présenté par le client. AVENTO le vérifie sur le serveur et indique s’il est valable chez vous. Les bons s’appliquent à l’envoi de la demande et ne sont pas réutilisables.
+254|Vérifier
+255|Déjà utilisé
+256|Remise
+257|Expire
+258|Utilisé sur la demande
+259|Ce bon est valable chez vous. Le client doit l’appliquer en envoyant une demande via AVENTO.
+260|Ce bon est restreint et inutilisable chez vous. Activez la participation aux récompenses dans le profil de l’entreprise pour accepter les bons généraux.
+261|Aucun bon avec ce code.
+262|Nom de l’entreprise
+263|Adresse
+264|Site web
+265|Accepter les bons AVENTO Rewards
+266|Les entreprises participantes peuvent être choisies par les clients détenant des bons. Vous vous engagez à honorer la remise indiquée sur la demande.
+267|Enregistrer le profil
+268|Profil enregistré
+269|Votre nom
+270|Inscrire l’entreprise
+271|Connexion partenaire
+272|Inscrivez votre entreprise
+273|Publiez vos services et recevez des demandes de clients AVENTO. Les nouvelles entreprises sont examinées avant d’apparaître sur la place de marché.
+274|Retour à la place de marché
+458|services au catalogue
+459|catégories
+460|promotion en cours
+461|promotions en cours
+462|Paramètres
+463|Thème
+464|Clair
+465|Sombre
+466|Langue
+467|Langue de l’appareil
+468|Taille du texte
+469|Police
+470|Police du site
+471|Police de l’appareil
+472|Rétablir les valeurs par défaut
+473|Assurance
+474|Contrôle du véhicule
+475|Réparation auto
+476|Lavage auto
+477|Services de pneus
+478|Assistance routière
+479|Esthétique auto
+480|Lavage extérieur et intérieur
+481|Pose, équilibrage et stockage de pneus
+482|Remorquage et dépannage routier
+483|Polissage, revêtements et restauration
+484|Les services auto de prestataires indépendants, au même endroit.
+485|Comparez des prestataires indépendants pour l’assurance, les réparations, les contrôles et plus encore. Envoyez une seule demande via AVENTO et suivez-la jusqu’au bout.
+486|À propos d’AVENTO
+487|AVENTO est une place de marché de services automobiles. Nous n’effectuons pas les services nous-mêmes : des prestataires indépendants publient leurs services et tarifs, et vous leur envoyez une demande depuis un seul compte.
+488|Prestataires indépendants
+489|Chaque prestataire est examiné par AVENTO avant d’apparaître au catalogue.
+490|Une demande, suivie
+491|Envoyez une demande, suivez son statut et obtenez les coordonnées du prestataire une fois acceptée.
+492|Vos données restent les vôtres
+493|Les prestataires ne voient votre téléphone et votre nom complet qu’après avoir accepté votre demande.
+494|Comment fonctionne AVENTO
+495|Trouvez
+496|Parcourez les prestataires approuvés et comparez services et prix.
+498|Envoyez une demande avec l’heure souhaitée. Le prestataire la confirme.
+499|Les services terminés peuvent rapporter des bons chez d’autres partenaires AVENTO.
+500|AVENTO Rewards
+501|Terminez un service éligible et recevez un bon à usage unique chez les partenaires participants.
+502|AVENTO est une place de marché. Les services sont fournis par des partenaires indépendants, qui fixent leurs prix et leurs disponibilités.
+503|AVENTO met en relation les clients et des prestataires de services indépendants.
+504|{0} résultats
+505|{0} résultat
+506|Jusqu’au {0}
+507|Bon {0}
+508|À partir de {0}
+509|Total estimé des services disponibles : {0}. Chaque service est envoyé à son prestataire comme demande distincte, et le prestataire confirme le prix final.
+510|Vous avez {0} nouvelle demande en attente.
+511|Vous avez {0} nouvelles demandes en attente.
+512|Demandes quotidiennes, {0} au total
+513|Prix ({0})
+514|Retirer « {0} » ? S’il a des demandes, il sera masqué au lieu d’être supprimé.
+527|AVENTO | Place de marché de services automobiles
+528|{0} minutes
+529|(facultatif)
+530|envoyée
+531|acceptée
+532|{0} min
+533|Comparez des prestataires et envoyez une demande.
+534|AVENTO est une place de marché. Des prestataires indépendants fixent services et prix ; vous envoyez une demande.
+535|Vérifiés par AVENTO avant publication.
+536|Une demande, un statut à suivre.
+537|Les prestataires ne voient vos données qu’après acceptation.
+538|Parcourez et comparez les services.
+539|Envoyez une demande. Le prestataire confirme.
+540|Gagnez des bons chez d’autres partenaires.
+541|Terminez un service, recevez un bon à usage unique.
+542|Les services sont fournis par des partenaires indépendants.
+543|Les services auto de prestataires indépendants, au même endroit.
+544|Connectez-vous pour envoyer une demande.
+545|Sans frais. Le prestataire fixe le prix final.
+546|Aucun résultat. Essayez d’autres filtres.
+547|Ajoutez des services depuis le catalogue.
+548|Total estimé : {0}
+549|Actualités
+550|Toutes les actualités
+551|Espace presse
+552|Pause
+553|Lecture
+554|Aller à l’actualité {0}
+555|Aucune actualité pour le moment
+556|Actualité introuvable
+557|Ajouter une actualité
+558|Modifier l’actualité
+559|Actualité supprimée
+560|Image de couverture
+561|Date de publication
+562|Laissez vide pour conserver l’image actuelle.
+563|JPG, PNG ou WebP. Format paysage conseillé.
+564|Utilisez une image JPG, PNG ou WebP
+565|Avec une date future, l’actualité reste masquée jusque-là.

@@ -1,0 +1,12 @@
+[Unit]
+Description=AVENTO database backup
+
+[Service]
+Type=oneshot
+User=avento
+Group=avento
+WorkingDirectory=/opt/avento
+EnvironmentFile=/etc/avento/avento.env
+ExecStart=/usr/bin/node scripts/backup.js
+ProtectSystem=strict
+ReadWritePaths=/var/lib/avento /var/backups/avento

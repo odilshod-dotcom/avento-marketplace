@@ -1,0 +1,42 @@
+/* Liquid-glass layer for the partner dashboard and admin console (loaded after ui.css and glass-theme.css) */
+#root { position: relative; z-index: 1; }
+.shell { grid-template-columns: 296px minmax(0, 1fr); }
+.sidebar { position: sticky; top: 16px; height: calc(100vh - 32px); margin: 16px 0 16px 16px; border: 0; border-radius: 34px; background: transparent; padding: 24px 16px; }
+.sidebar .logo { color: var(--ink); }
+.logo small { color: var(--muted); }
+.side-nav a, .sidebar .logo, .tabs a { text-decoration: none; }
+.side-nav a { color: var(--ink-2); border-radius: 14px; transition: background-color .15s ease, transform .15s ease; }
+.side-nav a:hover { background: rgba(255,255,255,.6); color: var(--ink); }
+
+.side-nav a[aria-current="page"] { background: rgba(255,255,255,.95); color: var(--ink); box-shadow: 0 1px 4px rgba(27,54,93,.12); }
+.side-nav .group, .side-foot { color: var(--muted); }
+.main { padding-top: 32px; }
+
+/* surfaces: every card-like block is CSS glass; the sidebar is drawn by the WebGL shader */
+.card, .stat, .notice, .auth-card > .card {
+  background: var(--lite-bg); backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255,255,255,.85); box-shadow: var(--lite-shadow); border-radius: 24px; color: var(--ink);
+}
+.card-head, .pager, .modal-head, .modal-foot { border-color: var(--line); background: transparent; }
+.table th { background: transparent; color: var(--muted); border-color: var(--line); }
+.table td { border-color: var(--line); }
+.table tbody tr:hover td { background: rgba(255,255,255,.5); }
+.tabs { border-color: var(--line); } .tabs a { color: var(--muted); } .tabs a:hover, .tabs a[aria-current="page"] { color: var(--ink); } .tabs a[aria-current="page"] { border-color: var(--ink); }
+.bars span { background: var(--ink); opacity: .75; } .bars span.zero { background: rgba(20,23,28,.18); }
+.skeleton { background: rgba(20,23,28,.08); }
+.shell-top { background: var(--lite-bg); backdrop-filter: blur(20px); border-color: var(--line); }
+.main-head h1 { letter-spacing: -.03em; }
+.auth-card .logo { color: var(--ink); }
+.check input { accent-color: #14171c; }
+
+@media (max-width: 860px) {
+  .shell { grid-template-columns: 1fr; }
+  .sidebar { position: fixed; inset: 12px auto 12px 12px; width: 280px; height: auto; margin: 0; transform: translateX(-120%); transition: transform .25s ease; z-index: 40; }
+  .sidebar.open { transform: none; box-shadow: 0 0 0 100vmax rgba(240,244,250,.6); }
+}
+
+.logo-crop { display: block; width: 168px; height: 42px; background: url(/shared/brand/logo-horizontal.png) left center / contain no-repeat; }
+.sidebar .logo { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding-bottom: 20px; }
+.logo small { margin-left: 6px; }
+.auth-card .logo { display: flex; align-items: center; }
+.shell-top .logo-crop { width: 132px; height: 33px; }
