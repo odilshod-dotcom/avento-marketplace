@@ -139,6 +139,7 @@ async function home() {
   const promoLink = (p) => (p.service_id ? `#/service/${p.service_id}` : p.category_slug ? `#/browse?category=${p.category_slug}` : '#/browse');
   const until = (p) => (p.ends_at ? `Until ${fmtDate(p.ends_at)}` : 'Ongoing');
   return h('div', [
+    newsSection(news),
     h('section', { class: 'hero' }, h('div', { class: 'wrap' },
       h('h1', c.hero_title), h('p', { class: 'lead' }, c.hero_subtitle),
       h('div', { class: 'hero-actions' }, h('a', { class: 'btn btn-white', href: '#/browse' }, 'Open the catalog', ic('arrow-right')), h('a', { class: 'btn btn-line', href: '#about', onclick: (e) => { e.preventDefault(); document.getElementById('about')?.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth' }); } }, 'About us')),
@@ -157,7 +158,6 @@ async function home() {
       steps.length ? h('section', { class: 'section', id: 'how' }, h('div', { class: 'section-title' }, h('h2', c.how_title)), h('div', { class: 'steps' }, steps.map((x, i) => h('div', { class: 'lite stack-g' }, ic(stepIcons[i % 3], 'lg'), h('h3', x.title), h('p', { class: 'muted' }, x.text))))) : null,
       h('div', { class: 'band', 'data-dots': '' }, h('div', h('small', 'Rewards'), h('h2', c.rewards_title), h('p', { class: 'lead' }, c.rewards_text),
         h('p', { style: { marginTop: '22px' } }, h('a', { class: 'btn btn-accent', href: '#/rewards' }, 'How rewards work'))), h('div', { class: 'orb' }, ic('gift', 'xl')))),
-    newsSection(news),
     h('div', { class: 'wrap' }, h('p', { class: 'foot-note' }, c.disclaimer))]);
 }
 

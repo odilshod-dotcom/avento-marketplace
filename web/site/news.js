@@ -1,4 +1,4 @@
-// News: the carousel at the end of the home page, the list (#/news) and a single item (#/news/:id).
+// News: the carousel at the top of the home page, the list (#/news) and a single item (#/news/:id).
 import { h, mount, api, qs, fmtDate, emptyState, pager } from '/shared/ui.js';
 
 const AUTOPLAY_MS = 5000;
@@ -12,7 +12,7 @@ function cover(n, lazy = true) {
   const fit = (e) => { if (e.target.naturalWidth < e.target.naturalHeight * 1.15) e.target.classList.add('whole'); };
   return h('div', { class: 'news-cover' }, h('img', { src: n.image_url, alt: '', loading: lazy ? 'lazy' : 'eager', decoding: 'async', onload: fit }));
 }
-const card = (n) => h('a', { class: 'news-card', href: `#/news/${n.id}` }, cover(n), h('h3', n.title), date(n));
+const card = (n, i) => h('a', { class: 'news-card', href: `#/news/${n.id}` }, cover(n, i > 2), h('h3', n.title), date(n));
 
 /** Latest news for the home page. The section is optional: a failure here must not break the page. */
 export const latestNews = () => api('GET', '/api/news?pageSize=8').then((r) => r.items).catch(() => []);

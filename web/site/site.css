@@ -395,8 +395,9 @@ html[dir="rtl"] .filter-pop { right: auto; left: 0; transform-origin: top left; 
   .top-actions .ic + .btn-label { display: none; } /* signed in: the person icon is enough */
 }
 
-/* ===== News: full-bleed carousel at the end of the home page, list and article ===== */
+/* ===== News: full-bleed carousel at the top of the home page, list and article ===== */
 .eyebrow { display: block; margin-bottom: 8px; color: var(--accent); font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.section.news { padding: 32px 0 40px; }
 .news-all { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 1.1rem; text-decoration: none; }
 [dir="rtl"] .news-all .ic { transform: scaleX(-1); }
 .news-track { --edge: max(24px, calc((100% - 1200px) / 2 + 24px)); display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); padding: 6px var(--edge) 10px; scrollbar-width: none; }
