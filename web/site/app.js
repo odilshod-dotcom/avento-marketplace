@@ -59,7 +59,7 @@ function renderTop() {
 function supportBar() {
   const link = (icon, label, href, ext) => h('a', { class: 'support-link', href, ...(ext ? { target: '_blank', rel: 'noopener noreferrer' } : {}) }, ic(icon), h('span', { 'data-notr': '' }, label));
   return h('div', { class: 'support-bar' }, h('div', { class: 'wrap' }, h('strong', 'Support'),
-    h('div', { class: 'support-links' }, link('telegram', '@aventogroup_uz', 'https://t.me/aventogroup_uz', true), link('instagram', '@aventogroup.uz', 'https://instagram.com/aventogroup.uz', true), link('phone', '+998 868 0123', 'tel:+9988680123'))));
+    h('div', { class: 'support-links' }, link('telegram', '@aventogroup_uz', 'https://t.me/aventogroup_uz', true), link('instagram', '@aventogroup.uz', 'https://instagram.com/aventogroup.uz', true), link('phone', '+998 95 868 0123', 'tel:+998958680123'))));
 }
 let currentSection = '/';
 function markActive() { topbar.querySelectorAll('.topnav a[data-to]').forEach((a) => a.setAttribute('aria-current', a.dataset.to === currentSection ? 'page' : 'false')); }
