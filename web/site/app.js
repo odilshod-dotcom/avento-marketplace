@@ -8,7 +8,7 @@ import { animatePage, initMotion } from './motion.js';
 import { initSettings, setTheme } from '/shared/settings.js';
 import { initDots } from '/shared/dots.js';
 import { applyLanguage } from '/shared/i18n.js';
-import { latestNews, newsPanel, newsList, newsItem } from './news.js';
+import { latestNews, newsPanel, newsList, newsItem } from './news.js?v=2';
 
 const state = { user: null, settings: {}, content: {}, categories: [], cart: new Set() };
 const page = document.getElementById('page');
